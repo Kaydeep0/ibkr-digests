@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>ARCHITECTURE · Dollar Rails · 2026-08-21</title>
+<title>ARCHITECTURE · Dollar Rails · 2026-09-03</title>
 <meta name="robots" content="noindex"/>
 </head><body style="margin:0;padding:0;background:#e8eef5;">
 
@@ -11,14 +11,8 @@
   <div style="max-width:960px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;">
     <a href="../" style="color:#99f6e4;font-weight:700;text-decoration:none;letter-spacing:.04em;">IBKR DIGESTS</a>
     <span style="color:#64748b;">|</span>
-    <a href="../spacex/" style="color:#e2e8f0;text-decoration:none;">SPACEX</a> · <a href="../scout/" style="color:#e2e8f0;text-decoration:none;">SCOUT</a> · <a href="../ycc/" style="color:#e2e8f0;text-decoration:none;">YCC</a> · <a href="../capital/" style="color:#e2e8f0;text-decoration:none;">CAPITAL</a> · <a href="../architecture/" style="color:#fde68a;font-weight:700;text-decoration:none;">ARCHITECTURE</a>
-    <span style="margin-left:auto;color:#94a3b8;">asof 2026-08-21 · research only</span>
-  </div>
-</div>
-
-<div style="max-width:720px;margin:0 auto;padding:0 12px 18px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
-  <div style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;font-size:12px;color:#64748b;">
-    <strong style="color:#0f172a;">Historical archive</strong> · <a href="./2026-08-21/" style="color:#0f766e;">2026-08-21</a>
+    <a href="../spacex/" style="color:#e2e8f0;text-decoration:none;">SPACEX</a> · <a href="../scout/" style="color:#e2e8f0;text-decoration:none;">SCOUT</a> · <a href="../ycc/" style="color:#e2e8f0;text-decoration:none;">YCC</a> · <a href="../capital/" style="color:#e2e8f0;text-decoration:none;">CAPITAL</a> · <a href="../rules/" style="color:#e2e8f0;text-decoration:none;">RULES</a> · <a href="../architecture/" style="color:#fde68a;font-weight:700;text-decoration:none;">ARCHITECTURE</a>
+    <span style="margin-left:auto;color:#94a3b8;">asof 2026-09-03 · research only</span>
   </div>
 </div>
 
@@ -160,19 +154,130 @@
     <div class="kicker">Architecture · Claim Hierarchy</div>
     <h1>Dollar Rails · Current Verified State</h1>
     <p>Hierarchy of claims and privileges across Treasuries, permitted reserves, private dollar liabilities, and conversion — plus sovereign BTC/gold as a separate channel. Missing edges are part of the result.</p>
-    <div class="meta">asof 2026-08-21 · 16 admitted · 14 withheld · no system-wide score</div>
+    <div class="meta">asof 2026-09-03 · 16 admitted · 14 withheld · no system-wide score</div>
   </div>
 
   
   <div class="watch-strip" aria-label="Architecture watch">
-    <div><span class="wk">Last check</span><span class="wv">Aug 21, 2026 7:33 AM PT</span></div>
+    <div><span class="wk">Last check</span><span class="wv">Sep 3, 2026 10:32 AM PT</span></div>
     <div><span class="wk">Last verified architecture change</span><span class="wv">Aug 21, 2026</span></div>
-    <div><span class="wk">Watch status</span><span class="wv changed">STATE_CHANGED</span></div>
+    <div><span class="wk">Watch status</span><span class="wv ">WATCHING</span></div>
   </div>
 
 
+  
+
+<style id="digest-reading-css">
+  .drl{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0f172a;}
+  .drl-today{background:#0f172a;color:#e2e8f0;border-radius:14px;padding:18px 18px 16px;margin:0 0 16px;}
+  .drl-kicker{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#99f6e4;margin:0 0 10px;}
+  .drl-block{margin:0 0 14px;}
+  .drl-block:last-child{margin-bottom:0;}
+  .drl-lab{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;margin:0 0 6px;}
+  .drl-prose{font-size:15px;line-height:1.5;color:#f8fafc;margin:0;}
+  .drl-list{margin:0;padding-left:18px;color:#e2e8f0;font-size:14px;line-height:1.5;}
+  .drl-list li{margin:0 0 4px;}
+  .drl-muted{font-size:12px;color:#94a3b8;margin:6px 0 0;}
+  .drl-chain{margin:8px 0 0;}
+  .drl-step{display:flex;gap:10px;align-items:flex-start;}
+  .drl-rail{flex:0 0 16px;display:flex;flex-direction:column;align-items:center;}
+  .drl-dot{width:12px;height:12px;border-radius:999px;margin-top:3px;}
+  .drl-stem{width:2px;flex:1;min-height:10px;background:#334155;margin:2px 0 0;}
+  .drl-step-body{flex:1;padding:0 0 10px;}
+  .drl-step-lab{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#f8fafc;}
+  .drl-step-note{font-size:13px;color:#cbd5e1;line-height:1.4;margin:2px 0 0;}
+  .drl-dot-active{background:#fde68a;}
+  .drl-dot-watch{background:#38bdf8;}
+  .drl-dot-quiet{background:#64748b;}
+  .drl-dot-stop{background:#fb7185;}
+  .drl-dot-unavailable{background:#475569;}
+  .drl-evidence{margin:18px 0 14px;}
+  .drl-evidence>h2,.drl-methods>summary{
+    font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-evidence>h2{margin:0 0 10px;}
+  .drl-methods{
+    background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:16px 0;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-methods>summary{cursor:pointer;font-weight:700;}
+  .drl-tx{
+    background:#0b1220;color:#e2e8f0;border-radius:16px;padding:22px 20px;margin:0 0 18px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-tx h1{margin:8px 0 8px;font-size:26px;color:#f8fafc;}
+  .drl-tx-row{display:flex;flex-direction:column;gap:0;margin:16px 0 0;}
+  .drl-tx-node{background:rgba(15,23,42,.45);border:1px solid #1e293b;border-radius:10px;padding:10px 12px;}
+  .drl-tx-arrow{text-align:center;color:#64748b;font-size:14px;padding:4px 0;}
+  .drl-tx-id{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#99f6e4;}
+  .drl-tx-role{font-size:11px;color:#94a3b8;margin:2px 0 6px;}
+  .drl-tx-note{font-size:13px;line-height:1.45;color:#e2e8f0;}
+  .drl-connect{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;margin:0 0 18px;}
+  .drl-connect h2{margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;}
+  .drl-connect p{margin:0;font-size:15px;line-height:1.5;color:#0f172a;}
+</style>
+
+<section id="digest-reading-layer" class="drl drl-today">
+  <div class="drl-kicker">Today</div>
+  <div class="drl-block">
+    <div class="drl-lab">A. What is happening?</div>
+    <p class="drl-prose">GENIUS statute is ENACTED. The implementing rule is proposed rule. Treasury bills are 22.22% of marketable debt on the admitted MSPD print. USDT reports $114.96B in Treasury bills as a permitted reserve holding. A broker funding rail and automatic dollar conversion are verified at Interactive Brokers. USDC circulating supply is admitted at $73.83B. No architecture changes today.</p>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">B. What changed?</div>
+    <ul class="drl-list"><li>No architecture cell change on this check.</li></ul>
+    
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">C. Where does this sit in the chain?</div>
+    <div class="drl-muted">Sovereign claims → permitted reserve assets → private dollar liabilities → institutional conversion → distribution / settlement</div>
+    <div class="drl-chain"><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Sovereign claims</div>
+    <div class="drl-step-note">Bill share 22.22%</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Permitted reserve assets</div>
+    <div class="drl-step-note">USDT Treasury bills $114.96B</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Private dollar liabilities</div>
+    <div class="drl-step-note">USDC circulating $73.83B</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Institutional conversion</div>
+    <div class="drl-step-note">IBKR funding and auto-conversion verified</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-watch"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Distribution / settlement</div>
+    <div class="drl-step-note">Cash-clearing rule admitted as legal state; operational utilization is a separate clock</div>
+  </div>
+</div></div>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">D. What am I watching next?</div>
+    <ul class="drl-list"><li>Whether USDC circulating supply or reserve bills become admitted — that is the missing private-liability edge.</li><li>A cell change in an already-admitted row. The watch is frozen; the cell is the signal.</li><li>Whether the GENIUS implementing rule leaves the proposed-rule state.</li></ul>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">E. What would break this read?</div>
+    <ul class="drl-list"><li>An admitted claim flipping to withheld without a source correction.</li><li>Observed utilization of a rail this page still marks unobserved — that would move the stop.</li><li>Collapsing legal eligibility, operational availability, and utilization into one state.</li></ul>
+  </div>
+</section>
+
+
+  <section id="digest-evidence">
   <div class="daily">
-    <strong>Daily read:</strong> Verified primary-source observations currently show Treasury bills at 22.22% of marketable debt based on 2026-07-31 MSPD data, Fed SOMA Treasury holdings at $4.54T as of 2026-08-19, USDT reporting $114.96B of U.S. Treasury Bills as of 2026-06-30, USDC circulating supply at $72.96B, verified USDC funding and automatic conversion at IBKR, GENIUS statute ENACTED, GENIUS implementation in proposed-rule state, and final Treasury cash- and repo-clearing rules with compliance timing tracked separately. No architecture changes today. Claim Hierarchy — claims with admitted legal privileges: UST_BILLS under GENIUS_ACT; GOLD under US_OFFICIAL_GOLD_RESERVE; PERMITTED_RESERVE_SET under GENIUS_ACT; explicit exclusions: BTC excluded from GENIUS payment-stablecoin reserves; operational privileges at IBKR: BROKER_FUNDING, AUTOMATIC_USD_CONVERSION; verified conversion path USDC → IBKR → USD; observed utilization unchanged at N/D across privilege cells; issuer GENIUS_STATUS remains N/D for USDT/USDC/PYUSD/RLUSD/USDG (no primary permit disclosure).
+    <strong>Daily read:</strong> Verified primary-source observations currently show Treasury bills at 22.22% of marketable debt based on 2026-07-31 MSPD data, Fed SOMA Treasury holdings at $4.55T as of 2026-08-26, USDT reporting $114.96B of U.S. Treasury Bills as of 2026-06-30, USDC circulating supply at $73.83B, verified USDC funding and automatic conversion at IBKR, GENIUS statute ENACTED, GENIUS implementation in proposed-rule state, and final Treasury cash- and repo-clearing rules with compliance timing tracked separately. No architecture changes today. Claim Hierarchy — claims with admitted legal privileges: UST_BILLS under GENIUS_ACT; GOLD under US_OFFICIAL_GOLD_RESERVE; PERMITTED_RESERVE_SET under GENIUS_ACT; explicit exclusions: BTC excluded from GENIUS payment-stablecoin reserves; operational privileges at IBKR: BROKER_FUNDING, AUTOMATIC_USD_CONVERSION; verified conversion path USDC → IBKR → USD; observed utilization unchanged at N/D across privilege cells; issuer GENIUS_STATUS remains N/D for USDT/USDC/PYUSD/RLUSD/USDG (no primary permit disclosure).
   </div>
 
   
@@ -396,7 +501,7 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">Marketable Treasury debt</div>
   <div class="val">$31.46T</div>
   <div class="meta-line">
-    unit USD_MM · asof 2026-07-31 · age 21d · U.S. Treasury / Fiscal Service · VERIFIED
+    unit USD_MM · asof 2026-07-31 · age 34d · U.S. Treasury / Fiscal Service · VERIFIED
   </div>
   
   <details class='prov'><summary>Evidence / provenance · ust_marketable_debt</summary><ul><li><span class='pk'>asof</span> 2026-07-31</li><li><span class='pk'>stale_after</span> 2026-09-14T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Treasury / Fiscal Service</li><li><span class='pk'>source URL</span> <a href="https://fiscaldata.treasury.gov/">https://fiscaldata.treasury.gov/</a></li><li><span class='pk'>source_document_hash</span> 0c38a6a655f8e81030d5512602c13b1295889e1111855f83bf4804ab5fec8777</li><li><span class='pk'>observation_fingerprint</span> fbf68c04d3003635084ff5f388b091deff933bcd12d06155a9e9ac3e8c3ee5d9</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> primary_structured_data_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
@@ -405,7 +510,7 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">Treasury bills outstanding</div>
   <div class="val">$6.99T</div>
   <div class="meta-line">
-    unit USD_MM · asof 2026-07-31 · age 21d · U.S. Treasury / Fiscal Service · VERIFIED
+    unit USD_MM · asof 2026-07-31 · age 34d · U.S. Treasury / Fiscal Service · VERIFIED
   </div>
   
   <details class='prov'><summary>Evidence / provenance · ust_bills_outstanding</summary><ul><li><span class='pk'>asof</span> 2026-07-31</li><li><span class='pk'>stale_after</span> 2026-09-14T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Treasury / Fiscal Service</li><li><span class='pk'>source URL</span> <a href="https://fiscaldata.treasury.gov/">https://fiscaldata.treasury.gov/</a></li><li><span class='pk'>source_document_hash</span> a3c26e85ea153e5ef13c0fc2837f7e51c7dcfcc972e1149f93fe7d07b42a3f48</li><li><span class='pk'>observation_fingerprint</span> 9efab137e59e83c5d407164b3c9cae5bcf7044dec0264f6289242f12d25bef5d</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> primary_structured_data_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
@@ -414,28 +519,28 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">Bill share of marketable</div>
   <div class="val">22.22%</div>
   <div class="meta-line">
-    unit PCT · asof 2026-07-31 · age 21d · Derived — MSPD (admitted inputs) · VERIFIED
+    unit PCT · asof 2026-07-31 · age 34d · Derived — MSPD (admitted inputs) · VERIFIED
   </div>
   
   <details class='prov'><summary>Evidence / provenance · ust_bill_share</summary><ul><li><span class='pk'>asof</span> 2026-07-31</li><li><span class='pk'>stale_after</span> 2026-09-14T00:00:00Z</li><li><span class='pk'>source authority</span> Derived — MSPD (admitted inputs)</li><li><span class='pk'>source URL</span> <a href="https://fiscaldata.treasury.gov/">https://fiscaldata.treasury.gov/</a></li><li><span class='pk'>source_document_hash</span> —</li><li><span class='pk'>observation_fingerprint</span> 28c189e488795cb7e28bb738d142f1fe40ed4052092979a1363ebfad217dabf3</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> derived_from_admitted_freshness_ok</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
 <div class="row ok">
   <div class="lab">Fed Treasury holdings (SOMA)</div>
-  <div class="val">$4.54T</div>
+  <div class="val">$4.55T</div>
   <div class="meta-line">
-    unit USD_MM · asof 2026-08-19 · age 2d · Federal Reserve (H.4.1) · VERIFIED
+    unit USD_MM · asof 2026-08-26 · age 8d · Federal Reserve (H.4.1) · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · fed_ust_holdings</summary><ul><li><span class='pk'>asof</span> 2026-08-19</li><li><span class='pk'>stale_after</span> 2026-09-09T00:00:00Z</li><li><span class='pk'>source authority</span> Federal Reserve (H.4.1)</li><li><span class='pk'>source URL</span> <a href="https://www.federalreserve.gov/releases/h41/current/">https://www.federalreserve.gov/releases/h41/current/</a></li><li><span class='pk'>source_document_hash</span> 8d9b3225a0c145330816cfe219a20ce6b108df78f860b0031ca86ab32ba25bac</li><li><span class='pk'>observation_fingerprint</span> c9afcc6df29e8b983acdf34f5f49fef8a6de0d15b88926cf4333eaf4ffb50f76</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> html_table_value_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · fed_ust_holdings</summary><ul><li><span class='pk'>asof</span> 2026-08-26</li><li><span class='pk'>stale_after</span> 2026-09-16T00:00:00Z</li><li><span class='pk'>source authority</span> Federal Reserve (H.4.1)</li><li><span class='pk'>source URL</span> <a href="https://www.federalreserve.gov/releases/h41/current/">https://www.federalreserve.gov/releases/h41/current/</a></li><li><span class='pk'>source_document_hash</span> 6dc644b4d99463fb09c8ed0a7b79fb4a2904b1fcb44df4bd32d6ce5165836fcc</li><li><span class='pk'>observation_fingerprint</span> 07c0ba869c466b8accdd2e69e7d22d165b613e7bcf2a391e1d72138fef5f5076</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> html_table_value_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
 <div class="row ok">
   <div class="lab">Foreign official custody (H.4.1)</div>
-  <div class="val">$2.59T</div>
+  <div class="val">$2.62T</div>
   <div class="meta-line">
-    unit USD_MM · asof 2026-08-19 · age 2d · Federal Reserve (H.4.1) · VERIFIED
+    unit USD_MM · asof 2026-08-26 · age 8d · Federal Reserve (H.4.1) · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · fo_custody_h41</summary><ul><li><span class='pk'>asof</span> 2026-08-19</li><li><span class='pk'>stale_after</span> 2026-09-09T00:00:00Z</li><li><span class='pk'>source authority</span> Federal Reserve (H.4.1)</li><li><span class='pk'>source URL</span> <a href="https://www.federalreserve.gov/releases/h41/current/">https://www.federalreserve.gov/releases/h41/current/</a></li><li><span class='pk'>source_document_hash</span> 845155e70e1f1097f6cb3b3cc7dd111fd1398bab599df37be0f068c1c8bb641e</li><li><span class='pk'>observation_fingerprint</span> 4199597e718e5cc47fe9cc7da6600f077199febf4663a1c4f6ec2f92c993a191</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> html_table_value_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · fo_custody_h41</summary><ul><li><span class='pk'>asof</span> 2026-08-26</li><li><span class='pk'>stale_after</span> 2026-09-16T00:00:00Z</li><li><span class='pk'>source authority</span> Federal Reserve (H.4.1)</li><li><span class='pk'>source URL</span> <a href="https://www.federalreserve.gov/releases/h41/current/">https://www.federalreserve.gov/releases/h41/current/</a></li><li><span class='pk'>source_document_hash</span> 6f1aa07b2f4a8e8fd73d37f5fd78aefb88717c2eaf24352c5d9efa39715c60f5</li><li><span class='pk'>observation_fingerprint</span> d5dfd8a1405f711cb4bd89804eb1d90586a8f2fa9fd6fa8d4c3d6669e8f032da</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> html_table_value_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
   </section>
 
@@ -447,7 +552,7 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">USDT · U.S. Treasury Bills</div>
   <div class="val">$114.96B</div>
   <div class="meta-line">
-    unit USD · asof 2026-06-30 · age 52d · Tether Official Transparency · VERIFIED
+    unit USD · asof 2026-06-30 · age 65d · Tether Official Transparency · VERIFIED
   </div>
   <div class='note-line'>source category = U.S. Treasury Bills · not total reserves / not net Treasury demand</div>
   <details class='prov'><summary>Evidence / provenance · usdt_reserve_treasury_bills</summary><ul><li><span class='pk'>asof</span> 2026-06-30</li><li><span class='pk'>stale_after</span> 2026-10-28T00:00:00Z</li><li><span class='pk'>source authority</span> Tether Official Transparency</li><li><span class='pk'>source URL</span> <a href="https://tether.to/en/transparency/">https://tether.to/en/transparency/</a></li><li><span class='pk'>source_document_hash</span> 0c32b00d45bdb6be4075a03f099c2b9b42b838d891d7c32467db98ee7380e9aa</li><li><span class='pk'>observation_fingerprint</span> 4735fc3dc2f50c67c3a4d6529cf8a7256163f6548cc36ebbf625990da4ce1319</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> primary_structured_data_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
@@ -456,19 +561,19 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">USDT reserve report as-of</div>
   <div class="val">2026-06-30</div>
   <div class="meta-line">
-    unit DATE · asof 2026-06-30 · age 52d · Tether Official Transparency · VERIFIED
+    unit DATE · asof 2026-06-30 · age 65d · Tether Official Transparency · VERIFIED
   </div>
   
   <details class='prov'><summary>Evidence / provenance · usdt_reserve_report_asof</summary><ul><li><span class='pk'>asof</span> 2026-06-30</li><li><span class='pk'>stale_after</span> 2026-10-28T00:00:00Z</li><li><span class='pk'>source authority</span> Tether Official Transparency</li><li><span class='pk'>source URL</span> <a href="https://tether.to/en/transparency/">https://tether.to/en/transparency/</a></li><li><span class='pk'>source_document_hash</span> 0c32b00d45bdb6be4075a03f099c2b9b42b838d891d7c32467db98ee7380e9aa</li><li><span class='pk'>observation_fingerprint</span> 5235183f791db4a5999abc6ebbdec2d1599f3586bbd060bba2b1e334e404fa8f</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> primary_structured_data_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
 <div class="row ok">
   <div class="lab">USDC circulating supply</div>
-  <div class="val">$72.96B</div>
+  <div class="val">$73.83B</div>
   <div class="meta-line">
-    unit USD · asof 2026-08-21 · age 0d · Circle · VERIFIED
+    unit USD · asof 2026-09-03 · age 0d · Circle · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · usdc_circulating_supply</summary><ul><li><span class='pk'>asof</span> 2026-08-21</li><li><span class='pk'>stale_after</span> 2026-08-28T00:00:00Z</li><li><span class='pk'>source authority</span> Circle</li><li><span class='pk'>source URL</span> <a href="https://www.circle.com/en/transparency">https://www.circle.com/en/transparency</a></li><li><span class='pk'>source_document_hash</span> 0bc20171dd0de9a413bb820d182541140f5405c5dc2b870789ad80114ee987be</li><li><span class='pk'>observation_fingerprint</span> ff60c7d6ba2c96b2e84b023f05efc61d5bf77636c7fb38dddce16d92c7c6213e</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> primary_structured_data_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · usdc_circulating_supply</summary><ul><li><span class='pk'>asof</span> 2026-09-03</li><li><span class='pk'>stale_after</span> 2026-09-10T00:00:00Z</li><li><span class='pk'>source authority</span> Circle</li><li><span class='pk'>source URL</span> <a href="https://www.circle.com/en/transparency">https://www.circle.com/en/transparency</a></li><li><span class='pk'>source_document_hash</span> 4ab59b9393d47263053203b3f9c529103060a65511b15e96a1dd9aeb38abb7b2</li><li><span class='pk'>observation_fingerprint</span> 47938f1aa54d2968812989a960c35f7ac1bc8e86cc908bb111c74826ea671eb1</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> primary_structured_data_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
   </section>
 
@@ -489,7 +594,7 @@ BTC → stablecoin collateral   N/D</pre>
     unit BOOL_TEXT · asof N/D · age N/D · Interactive Brokers LLC · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · ibkr_usdc_funding_rail</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> 2026-12-31T00:00:00Z</li><li><span class='pk'>source authority</span> Interactive Brokers LLC</li><li><span class='pk'>source URL</span> <a href="https://www.interactivebrokers.com/en/trading/stablecoin.php">https://www.interactivebrokers.com/en/trading/stablecoin.php</a></li><li><span class='pk'>source_document_hash</span> —</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> 2df312f7b4b7dde73b48ac7338eddad8ac99591b986b29d68dd6af563bc0b158</li><li><span class='pk'>verification reason</span> expected_found_in_source_body</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · ibkr_usdc_funding_rail</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> 2026-12-31T00:00:00Z</li><li><span class='pk'>source authority</span> Interactive Brokers LLC</li><li><span class='pk'>source URL</span> <a href="https://www.interactivebrokers.com/en/trading/stablecoin.php">https://www.interactivebrokers.com/en/trading/stablecoin.php</a></li><li><span class='pk'>source_document_hash</span> —</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> 04f8ae70b95d317d73f7062cbbef94b4a25b1df1d63784ee21ff68b403f47099</li><li><span class='pk'>verification reason</span> expected_found_in_source_body</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
 <div class="row ok">
   <div class="lab">Automatic USD conversion</div>
@@ -498,7 +603,7 @@ BTC → stablecoin collateral   N/D</pre>
     unit BOOL_TEXT · asof N/D · age N/D · Interactive Brokers LLC · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · ibkr_usdc_auto_convert_to_usd</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> 2026-12-31T00:00:00Z</li><li><span class='pk'>source authority</span> Interactive Brokers LLC</li><li><span class='pk'>source URL</span> <a href="https://www.interactivebrokers.com/en/trading/stablecoin.php">https://www.interactivebrokers.com/en/trading/stablecoin.php</a></li><li><span class='pk'>source_document_hash</span> —</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> a7ef9b6c10ec21ed268125390e41cc4e533953af3a6df2e99c57d1e0abb3eec8</li><li><span class='pk'>verification reason</span> expected_found_in_source_body</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · ibkr_usdc_auto_convert_to_usd</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> 2026-12-31T00:00:00Z</li><li><span class='pk'>source authority</span> Interactive Brokers LLC</li><li><span class='pk'>source URL</span> <a href="https://www.interactivebrokers.com/en/trading/stablecoin.php">https://www.interactivebrokers.com/en/trading/stablecoin.php</a></li><li><span class='pk'>source_document_hash</span> —</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> 8e8bba6ee4f21252be862a3fb714cf45aad681e6015e36e08a825fb3d86c0b28</li><li><span class='pk'>verification reason</span> expected_found_in_source_body</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div>
   </section>
 
@@ -510,7 +615,7 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">Statute legal state</div>
   <div class="val">ENACTED</div>
   <div class="meta-line">
-    unit STATE · asof 2025-07-18 · age 399d · U.S. Government Publishing Office · VERIFIED
+    unit STATE · asof 2025-07-18 · age 412d · U.S. Government Publishing Office · VERIFIED
   </div>
   
   <details class='prov'><summary>Evidence / provenance · genius_statute_legal_state</summary><ul><li><span class='pk'>asof</span> 2025-07-18</li><li><span class='pk'>stale_after</span> 2035-07-16T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Government Publishing Office</li><li><span class='pk'>source URL</span> <a href="https://www.govinfo.gov/app/details/PLAW-119publ27">https://www.govinfo.gov/app/details/PLAW-119publ27</a></li><li><span class='pk'>source_document_hash</span> 905e4bdd3300770832353cf2e111b5cbc70c17119a4044fb34860d876b38139d</li><li><span class='pk'>observation_fingerprint</span> 2f664b3d315a96c410ee464979f62483159d203dc79efcb4906e6f847ce26591</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
@@ -519,10 +624,10 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">Implementing rule state</div>
   <div class="val">PROPOSED_RULE</div>
   <div class="meta-line">
-    unit STATE · asof 2026-08-18 · age 3d · U.S. Federal Register / Department of the Treasury · VERIFIED
+    unit STATE · asof 2026-08-18 · age 16d · U.S. Federal Register / Department of the Treasury · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · genius_implementation_rule_state</summary><ul><li><span class='pk'>asof</span> 2026-08-18</li><li><span class='pk'>stale_after</span> 2027-08-18T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Federal Register / Department of the Treasury</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2026/08/18/2026-16796/guiding-and-establishing-national-innovation-for-us-stablecoins-genius-act-implementation">https://www.federalregister.gov/documents/2026/08/18/2026-16796/guiding-and-establishing-nationa…</a></li><li><span class='pk'>source_document_hash</span> 96bb691771e67bed386ce53bae4631104ee9ae9facbe73f1f05438ca6c207675</li><li><span class='pk'>observation_fingerprint</span> c569f170608569ce7d3ea41e6113ede52511a755cca5ef9d2ad510046e021ffe</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · genius_implementation_rule_state</summary><ul><li><span class='pk'>asof</span> 2026-08-18</li><li><span class='pk'>stale_after</span> 2027-08-18T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Federal Register / Department of the Treasury</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2026/08/18/2026-16796/guiding-and-establishing-national-innovation-for-us-stablecoins-genius-act-implementation">https://www.federalregister.gov/documents/2026/08/18/2026-16796/guiding-and-establishing-nationa…</a></li><li><span class='pk'>source_document_hash</span> 0a59778b5b6b182b47c0d6df504e7c2ffaa4977b5af8faf007ce9d8db628661b</li><li><span class='pk'>observation_fingerprint</span> 1faa529c6f81a482763643b593d21ebc03171aa81970a949b9736b1cccc4d33a</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div><div class='clocks'><div class='clock'><span class='ck'>Published</span><span class='cv'>2026-08-18</span></div><div class='clock'><span class='ck'>Effective</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Comment deadline</span><span class='cv'>2026-10-19</span></div><div class='clock'><span class='ck'>Compliance deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Operational</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Legal state</span><span class='cv'>PROPOSED_RULE</span></div><div class='clock'><span class='ck'>Operational state</span><span class='cv'>N/D</span></div></div>
 <div class="row ok">
   <div class="lab">Foreign-issuer pathway (OCC)</div>
@@ -531,7 +636,7 @@ BTC → stablecoin collateral   N/D</pre>
     unit STATE · asof N/D · age N/D · Office of the Comptroller of the Currency · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · genius_foreign_registration</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> Office of the Comptroller of the Currency</li><li><span class='pk'>source URL</span> <a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24.html">https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24.html</a></li><li><span class='pk'>source_document_hash</span> 29909a81d698b5b6e32173d47a558dc626f2483f4574c0aaea6788beea49d943</li><li><span class='pk'>observation_fingerprint</span> 298d22ce05ab9caec55638d29420d3e86c23deef3865c80f28e9a6e59af20ea6</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · genius_foreign_registration</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> Office of the Comptroller of the Currency</li><li><span class='pk'>source URL</span> <a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24.html">https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24.html</a></li><li><span class='pk'>source_document_hash</span> d1a4183af794353d1b3c70448adf253a6cce13a1533b8b8bd12f206a01e11a54</li><li><span class='pk'>observation_fingerprint</span> 97711846186858f80bf022716cdc77f3aa3b9a06e2eaf4f828feaff5ed5148a0</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div><div class='clocks'><div class='clock'><span class='ck'>Published</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Effective</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Comment deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Compliance deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Operational</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Legal state</span><span class='cv'>PROPOSED_RULE</span></div><div class='clock'><span class='ck'>Operational state</span><span class='cv'>N/D</span></div></div>
   </section>
 
@@ -543,19 +648,19 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">Cash clearing rule state</div>
   <div class="val">FINAL_RULE</div>
   <div class="meta-line">
-    unit STATE · asof 2025-03-04 · age 535d · U.S. Securities and Exchange Commission / Federal Register · VERIFIED
+    unit STATE · asof 2025-03-04 · age 548d · U.S. Securities and Exchange Commission / Federal Register · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · cash_compliance_milestone</summary><ul><li><span class='pk'>asof</span> 2025-03-04</li><li><span class='pk'>stale_after</span> 2027-03-04T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Securities and Exchange Commission / Federal Register</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-for-standards-for-covered-clearing-agencies-for-us-treasury-securities">https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-fo…</a></li><li><span class='pk'>source_document_hash</span> bbf03d598ef9a4d60d273e2b8819478d326f518ae5302fc80887e0cd4d916f23</li><li><span class='pk'>observation_fingerprint</span> e731d31dba14ab1983669bb9bf9ac9b0850989ad5dd8e32670ec05a88915d562</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · cash_compliance_milestone</summary><ul><li><span class='pk'>asof</span> 2025-03-04</li><li><span class='pk'>stale_after</span> 2027-03-04T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Securities and Exchange Commission / Federal Register</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-for-standards-for-covered-clearing-agencies-for-us-treasury-securities">https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-fo…</a></li><li><span class='pk'>source_document_hash</span> 452568eb5d767e4cae0fe152395c5e2076b0f44b49b10031e8c67c3617de4a9a</li><li><span class='pk'>observation_fingerprint</span> 0adf6753fcc5f99abbccc55df12ac8ff813db31a65546e8b3b368478f7e6c9d2</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div><div class='clocks'><div class='clock'><span class='ck'>Published</span><span class='cv'>2025-03-04</span></div><div class='clock'><span class='ck'>Effective</span><span class='cv'>2025-03-04</span></div><div class='clock'><span class='ck'>Comment deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Compliance deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Operational</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Legal state</span><span class='cv'>FINAL_RULE</span></div><div class='clock'><span class='ck'>Operational state</span><span class='cv'>N/D</span></div></div>
 <div class="row ok">
   <div class="lab">Repo clearing rule state</div>
   <div class="val">FINAL_RULE</div>
   <div class="meta-line">
-    unit STATE · asof 2025-03-04 · age 535d · U.S. Securities and Exchange Commission / Federal Register · VERIFIED
+    unit STATE · asof 2025-03-04 · age 548d · U.S. Securities and Exchange Commission / Federal Register · VERIFIED
   </div>
   
-  <details class='prov'><summary>Evidence / provenance · repo_clearing</summary><ul><li><span class='pk'>asof</span> 2025-03-04</li><li><span class='pk'>stale_after</span> 2027-03-04T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Securities and Exchange Commission / Federal Register</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-for-standards-for-covered-clearing-agencies-for-us-treasury-securities">https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-fo…</a></li><li><span class='pk'>source_document_hash</span> bbf03d598ef9a4d60d273e2b8819478d326f518ae5302fc80887e0cd4d916f23</li><li><span class='pk'>observation_fingerprint</span> eb5fab6d94830db0dffc2c0626da6967cf821732c11afee9f319f8343fea4dca</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · repo_clearing</summary><ul><li><span class='pk'>asof</span> 2025-03-04</li><li><span class='pk'>stale_after</span> 2027-03-04T00:00:00Z</li><li><span class='pk'>source authority</span> U.S. Securities and Exchange Commission / Federal Register</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-for-standards-for-covered-clearing-agencies-for-us-treasury-securities">https://www.federalregister.gov/documents/2025/03/04/2025-03351/extension-of-compliance-dates-fo…</a></li><li><span class='pk'>source_document_hash</span> 452568eb5d767e4cae0fe152395c5e2076b0f44b49b10031e8c67c3617de4a9a</li><li><span class='pk'>observation_fingerprint</span> 3a89ee1ca4ebd4e0eb1f0c4cd907dbf5e41ec10514b5cefc8485065277f762db</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> regulatory_state_vector_verified</li><li><span class='pk'>disposition</span> ADMITTED</li></ul></details>
 </div><div class='clocks'><div class='clock'><span class='ck'>Published</span><span class='cv'>2025-03-04</span></div><div class='clock'><span class='ck'>Effective</span><span class='cv'>2025-03-04</span></div><div class='clock'><span class='ck'>Comment deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Compliance deadline</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Operational</span><span class='cv'>N/D</span></div><div class='clock'><span class='ck'>Legal state</span><span class='cv'>FINAL_RULE</span></div><div class='clock'><span class='ck'>Operational state</span><span class='cv'>N/D</span></div></div><p class='note-line'>Source text pairs repo compliance (June 30, 2027) with cash (December 31, 2026) — document publication/effective clocks shown separately.</p>
   </section>
 
@@ -570,7 +675,7 @@ BTC → stablecoin collateral   N/D</pre>
     unit — · asof N/D · age — · White House / Federal Register (EO 14233) · N/D · REGULATORY_STATUS_UNESTABLISHED
   </div>
   <div class='note-line'>EO 14233 — EXECUTIVE_ORDER_ACTIVE, not ENACTED</div>
-  <details class='prov'><summary>Evidence / provenance · strategic_bitcoin_reserve_legal_state</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> White House / Federal Register (EO 14233)</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2025/03/11/2025-03992">https://www.federalregister.gov/documents/2025/03/11/2025-03992</a></li><li><span class='pk'>source_document_hash</span> 352f171946cd58289f9cd4fa9b9ebdd2cf95134560e48992af0fafba58fa15b2</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · strategic_bitcoin_reserve_legal_state</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> White House / Federal Register (EO 14233)</li><li><span class='pk'>source URL</span> <a href="https://www.federalregister.gov/documents/2025/03/11/2025-03992">https://www.federalregister.gov/documents/2025/03/11/2025-03992</a></li><li><span class='pk'>source_document_hash</span> 876db3b88437e65f2dca1dd02fb5e1a6d070f8b015775aa8267796f800e93139</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
 </div>
 <div class="row gap">
   <div class="lab">Administration mandate</div>
@@ -624,10 +729,13 @@ BTC → stablecoin collateral   N/D</pre>
     unit — · asof N/D · age — · U.S. Treasury / Fiscal Service · N/D · REGULATORY_STATUS_UNESTABLISHED
   </div>
   <div class='note-line'>Smoke admit — atomic book-price claim preferred later</div>
-  <details class='prov'><summary>Evidence / provenance · gold_reserve_legal_treatment</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> U.S. Treasury / Fiscal Service</li><li><span class='pk'>source URL</span> <a href="https://fiscal.treasury.gov/resources/gold-report">https://fiscal.treasury.gov/resources/gold-report</a></li><li><span class='pk'>source_document_hash</span> f609a42c5c9ce6d143216d61c4a59600cfbd410114d7144286ba3312f9bbcef0</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · gold_reserve_legal_treatment</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> U.S. Treasury / Fiscal Service</li><li><span class='pk'>source URL</span> <a href="https://fiscal.treasury.gov/resources/gold-report">https://fiscal.treasury.gov/resources/gold-report</a></li><li><span class='pk'>source_document_hash</span> 33bad77fc9f46b994ab96bbc31f9e4ab1745f9bf19221f6c7e5ffd7a5fe33593</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
 </div><p class='note-line'>Channel B only. BTC does not back GENIUS stablecoins or Treasuries on this page. Holdings / acquisitions / market values remain N/D.</p>
   </section>
 
+  </section>
+  <details id="digest-methods" class="drl-methods" style="background:#fff;border:1px solid var(--line);border-radius:4px;padding:14px 16px;margin:0 0 14px;">
+  <summary style="cursor:pointer;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);">Methods / diagnostics · evidence gaps and withheld claims</summary>
   <section>
     <h2>8 · Evidence Gaps</h2>
     <p class="sub">Withheld claims rendered as N/D — never coerced. Includes SBR operational smokes and remaining Batch 2 gaps.</p>
@@ -650,17 +758,17 @@ BTC → stablecoin collateral   N/D</pre>
   <div class="lab">DTC tokenization state</div>
   <div class="val">N/D</div>
   <div class="meta-line">N/D · REGULATORY_STATUS_UNESTABLISHED · Pinned authoritative state document not yet located.</div>
-  <details class='prov'><summary>Evidence / provenance · dtc_tokenization_state</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> DTCC</li><li><span class='pk'>source URL</span> <a href="https://www.dtcc.com/">https://www.dtcc.com/</a></li><li><span class='pk'>source_document_hash</span> 7763dbdbabeac7987e4943d2aa2a009203117d242efe4b7231b842f3025261d9</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · dtc_tokenization_state</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> DTCC</li><li><span class='pk'>source URL</span> <a href="https://www.dtcc.com/">https://www.dtcc.com/</a></li><li><span class='pk'>source_document_hash</span> 0471589859a0b5283f22f3c761d2f600d3ec3fa474271252ea8c445c4baf315e</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
 </div><div class="row gap">
   <div class="lab">Nasdaq tokenized securities state</div>
   <div class="val">N/D</div>
   <div class="meta-line">N/D · REGULATORY_STATUS_UNESTABLISHED · Pinned authoritative state document not yet located.</div>
-  <details class='prov'><summary>Evidence / provenance · nasdaq_tokenized</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> Nasdaq</li><li><span class='pk'>source URL</span> <a href="https://www.nasdaq.com/">https://www.nasdaq.com/</a></li><li><span class='pk'>source_document_hash</span> 5660488de0784d955f506b6b95234fd7bdda5737a774e7ad8a88f299fbdb7a5f</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · nasdaq_tokenized</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> Nasdaq</li><li><span class='pk'>source URL</span> <a href="https://www.nasdaq.com/">https://www.nasdaq.com/</a></li><li><span class='pk'>source_document_hash</span> d14168c1edef7e7a3175286f02357c563081b2c9807b05eef2efdc8e51ecf7cc</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
 </div><div class="row gap">
   <div class="lab">NYSE tokenized securities state</div>
   <div class="val">N/D</div>
   <div class="meta-line">N/D · REGULATORY_STATUS_UNESTABLISHED · Pinned authoritative state document not yet located.</div>
-  <details class='prov'><summary>Evidence / provenance · nyse_tokenized</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> NYSE</li><li><span class='pk'>source URL</span> <a href="https://www.nyse.com/">https://www.nyse.com/</a></li><li><span class='pk'>source_document_hash</span> 717e370bccc5c7d2f795a66de6b4c0b7842a35dc7f7a64f45b5782974d53c799</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
+  <details class='prov'><summary>Evidence / provenance · nyse_tokenized</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> NYSE</li><li><span class='pk'>source URL</span> <a href="https://www.nyse.com/">https://www.nyse.com/</a></li><li><span class='pk'>source_document_hash</span> b7f672d36dfed2d8866a99cf6f719804bf48293d62ea33e9f6c7852aa74b5335</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
 </div><div class="row gap">
   <div class="lab">SBR operational state</div>
   <div class="val">N/D</div>
@@ -673,6 +781,7 @@ BTC → stablecoin collateral   N/D</pre>
   <details class='prov'><summary>Evidence / provenance · btc_reserve_operational_office</summary><ul><li><span class='pk'>asof</span> N/D</li><li><span class='pk'>stale_after</span> N/D</li><li><span class='pk'>source authority</span> U.S. Treasury</li><li><span class='pk'>source URL</span> <a href="https://home.treasury.gov/">https://home.treasury.gov/</a></li><li><span class='pk'>source_document_hash</span> 35a098715939e009d0c33db7d716523c71baaa5fd2262aebe9f8bb6b5e426381</li><li><span class='pk'>observation_fingerprint</span> —</li><li><span class='pk'>GF package_hash</span> —</li><li><span class='pk'>verification reason</span> REGULATORY_STATUS_UNESTABLISHED</li><li><span class='pk'>disposition</span> WITHHELD</li></ul></details>
 </div>
   </section>
+  </details>
 
   <div class="foot">
     Source: Batch 1 + Batch 2 + Reserve Layer Batch 1 + Privilege Map / Collateral / Conversion seed stores
@@ -682,5 +791,14 @@ BTC → stablecoin collateral   N/D</pre>
   </div>
 </div>
 
+
+<details id="digest-archive" class="drl-methods" style="max-width:720px;margin:16px auto;padding:12px 14px;
+  background:#fff;border:1px solid #e2e8f0;border-radius:12px;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+  <summary style="cursor:pointer;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0f766e;">
+    Historical archive · dated snapshots
+  </summary>
+  <div style="margin-top:10px;font-size:12px;color:#64748b;line-height:1.6;"><a href="./2026-09-03/" style="color:#0f766e;">2026-09-03</a> · <a href="./2026-09-02/" style="color:#0f766e;">2026-09-02</a> · <a href="./2026-09-01/" style="color:#0f766e;">2026-09-01</a> · <a href="./2026-08-31/" style="color:#0f766e;">2026-08-31</a> · <a href="./2026-08-28/" style="color:#0f766e;">2026-08-28</a> · <a href="./2026-08-27/" style="color:#0f766e;">2026-08-27</a> · <a href="./2026-08-26/" style="color:#0f766e;">2026-08-26</a> · <a href="./2026-08-25/" style="color:#0f766e;">2026-08-25</a> · <a href="./2026-08-24/" style="color:#0f766e;">2026-08-24</a> · <a href="./2026-08-21/" style="color:#0f766e;">2026-08-21</a></div>
+</details>
 
 </body></html>

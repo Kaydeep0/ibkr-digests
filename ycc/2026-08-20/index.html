@@ -6,7 +6,7 @@
   <div style="max-width:960px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;">
     <a href="../../" style="color:#99f6e4;font-weight:700;text-decoration:none;letter-spacing:.04em;">IBKR DIGESTS</a>
     <span style="color:#64748b;">|</span>
-    <a href="../../spacex/" style="color:#e2e8f0;text-decoration:none;">SPACEX</a> · <a href="../../scout/" style="color:#e2e8f0;text-decoration:none;">SCOUT</a> · <a href="../../ycc/" style="color:#fde68a;font-weight:700;text-decoration:none;">YCC</a> · <a href="../../capital/" style="color:#e2e8f0;text-decoration:none;">CAPITAL</a> · <a href="../../architecture/" style="color:#e2e8f0;text-decoration:none;">ARCHITECTURE</a>
+    <a href="../../spacex/" style="color:#e2e8f0;text-decoration:none;">SPACEX</a> · <a href="../../scout/" style="color:#e2e8f0;text-decoration:none;">SCOUT</a> · <a href="../../ycc/" style="color:#fde68a;font-weight:700;text-decoration:none;">YCC</a> · <a href="../../capital/" style="color:#e2e8f0;text-decoration:none;">CAPITAL</a> · <a href="../../rules/" style="color:#e2e8f0;text-decoration:none;">RULES</a> · <a href="../../architecture/" style="color:#e2e8f0;text-decoration:none;">ARCHITECTURE</a>
     <span style="margin-left:auto;color:#94a3b8;">asof 2026-08-20 · research only</span>
   </div>
 </div>
@@ -14,12 +14,6 @@
 <div style="max-width:720px;margin:0 auto;padding:10px 12px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
   <div style="background:#fffbeb;border:1px solid #f59e0b;border-radius:10px;padding:10px 12px;font-size:12px;color:#92400e;">
     Archived snapshot · 2026-08-20
-  </div>
-</div>
-
-<div style="max-width:720px;margin:0 auto;padding:0 12px 18px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
-  <div style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;font-size:12px;color:#64748b;">
-    <strong style="color:#0f172a;">Historical archive</strong> · <a href="../2026-08-20/" style="color:#0f766e;">2026-08-20</a> · <a href="../2026-08-19/" style="color:#0f766e;">2026-08-19</a> · <a href="../2026-08-13/" style="color:#0f766e;">2026-08-13</a>
   </div>
 </div>
 
@@ -31,16 +25,135 @@
   </div>
 
   
-<div style="background:#0f172a;color:#e2e8f0;border-radius:12px;padding:14px 16px;margin:0 0 14px;
-  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
-  <div style="font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#99f6e4;">Today's state</div>
-  <div style="font-size:15px;font-weight:600;margin:6px 0 12px;line-height:1.4;color:#f8fafc;">All three financing clocks are deteriorating, while policy response remains partial.</div>
-  <div style="font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;">What changed since yesterday</div>
-  <ul style='margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155;'><li style='margin:0 0 4px;'>First snapshot in grammar history — establishing baseline.</li></ul>
-  
-</div>
+
+<style id="digest-reading-css">
+  .drl{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0f172a;}
+  .drl-today{background:#0f172a;color:#e2e8f0;border-radius:14px;padding:18px 18px 16px;margin:0 0 16px;}
+  .drl-kicker{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#99f6e4;margin:0 0 10px;}
+  .drl-block{margin:0 0 14px;}
+  .drl-block:last-child{margin-bottom:0;}
+  .drl-lab{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;margin:0 0 6px;}
+  .drl-prose{font-size:15px;line-height:1.5;color:#f8fafc;margin:0;}
+  .drl-list{margin:0;padding-left:18px;color:#e2e8f0;font-size:14px;line-height:1.5;}
+  .drl-list li{margin:0 0 4px;}
+  .drl-muted{font-size:12px;color:#94a3b8;margin:6px 0 0;}
+  .drl-chain{margin:8px 0 0;}
+  .drl-step{display:flex;gap:10px;align-items:flex-start;}
+  .drl-rail{flex:0 0 16px;display:flex;flex-direction:column;align-items:center;}
+  .drl-dot{width:12px;height:12px;border-radius:999px;margin-top:3px;}
+  .drl-stem{width:2px;flex:1;min-height:10px;background:#334155;margin:2px 0 0;}
+  .drl-step-body{flex:1;padding:0 0 10px;}
+  .drl-step-lab{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#f8fafc;}
+  .drl-step-note{font-size:13px;color:#cbd5e1;line-height:1.4;margin:2px 0 0;}
+  .drl-dot-active{background:#fde68a;}
+  .drl-dot-watch{background:#38bdf8;}
+  .drl-dot-quiet{background:#64748b;}
+  .drl-dot-stop{background:#fb7185;}
+  .drl-dot-unavailable{background:#475569;}
+  .drl-evidence{margin:18px 0 14px;}
+  .drl-evidence>h2,.drl-methods>summary{
+    font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-evidence>h2{margin:0 0 10px;}
+  .drl-methods{
+    background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:16px 0;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-methods>summary{cursor:pointer;font-weight:700;}
+  .drl-tx{
+    background:#0b1220;color:#e2e8f0;border-radius:16px;padding:22px 20px;margin:0 0 18px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-tx h1{margin:8px 0 8px;font-size:26px;color:#f8fafc;}
+  .drl-tx-row{display:flex;flex-direction:column;gap:0;margin:16px 0 0;}
+  .drl-tx-node{background:rgba(15,23,42,.45);border:1px solid #1e293b;border-radius:10px;padding:10px 12px;}
+  .drl-tx-arrow{text-align:center;color:#64748b;font-size:14px;padding:4px 0;}
+  .drl-tx-id{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#99f6e4;}
+  .drl-tx-role{font-size:11px;color:#94a3b8;margin:2px 0 6px;}
+  .drl-tx-note{font-size:13px;line-height:1.45;color:#e2e8f0;}
+  .drl-connect{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;margin:0 0 18px;}
+  .drl-connect h2{margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;}
+  .drl-connect p{margin:0;font-size:15px;line-height:1.5;color:#0f172a;}
+</style>
+
+<section id="digest-reading-layer" class="drl drl-today">
+  <div class="drl-kicker">Today</div>
+  <div class="drl-block">
+    <div class="drl-lab">A. What is happening?</div>
+    <p class="drl-prose">All three financing clocks are deteriorating, while the policy response remains partial. The 30-year yield is 5.18%, 173 basis points above the model&#x27;s lower fiscal-carry comfort zone. Interest already absorbs 22.0% of federal revenue. About $2.458T of supply still has to clear outside the structural buyer base.</p>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">B. What changed?</div>
+    <ul class="drl-list"><li>Fiscal Carry Gap: 150 bp → 173 bp (+23 bp)</li><li>30Y yield: 5.05% → 5.18% (+0.13%)</li><li>Interest/Revenue: 21.5% → 22.0% (+0.5%)</li><li>MPAR: 5.20% → 5.46% (+0.26%)</li><li>SFPI (financing pressure): 70 → 73 (+3)</li></ul>
+    <div class="drl-muted">versus prior observation · 2026-08-19</div>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">C. Where does this sit in the chain?</div>
+    <div class="drl-muted">Economic base → claims → issuance → absorption → market yield → interest expense → deficit → new claims</div>
+    <div class="drl-chain"><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-watch"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Economic base</div>
+    <div class="drl-step-note">Interest/revenue 22.0%</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Claims</div>
+    <div class="drl-step-note">Debt claims growing faster than the servicing base</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-watch"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Issuance</div>
+    <div class="drl-step-note">Private absorption requirement $2.458T</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Absorption</div>
+    <div class="drl-step-note">Structural absorption 10.0% · private burden 5.46%</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Market yield</div>
+    <div class="drl-step-note">30-year 5.18%</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Interest expense</div>
+    <div class="drl-step-note">Interest already 22.0% of revenue</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-watch"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Deficit</div>
+    <div class="drl-step-note">Carry feeds the next deficit; the model does not print a same-day deficit print here</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-watch"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">New claims</div>
+    <div class="drl-step-note">The loop returns to claims if the carry is not absorbed</div>
+  </div>
+</div></div>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">D. What am I watching next?</div>
+    <ul class="drl-list"><li>Whether the next auction clears with a larger private concession (higher yield, weaker structural bid).</li><li>Whether Treasury, Fed, or external tools add a second elevated pillar (policy becoming joint).</li><li>Whether the YCC necessity band leaves Moderate / Rising.</li><li>Who takes the next increment of duration — official accounts or price-sensitive private buyers.</li></ul>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">E. What would break this read?</div>
+    <ul class="drl-list"><li>A drop in the long yield that closes most of the fiscal carry gap without official absorption.</li><li>Structural buyers taking a larger share of new issuance (higher structural absorption).</li><li>Interest/revenue falling as revenue rises or effective rates fall.</li><li>Strong nominal GDP growth</li><li>↑ tax revenue / GDP</li></ul>
+  </div>
+</section>
 
 
+  <section id="digest-evidence" class="drl-evidence">
+  <h2 style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;margin:0 0 10px;">Evidence / Model</h2>
   <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
     <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 12px;">The four numbers to know</div>
     <div style="margin:0 0 12px;">
@@ -347,6 +460,10 @@
     </div>
   </div>
 
+  </section>
+  <details id="digest-methods" class="drl-methods" style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:0 0 14px;">
+  <summary style="cursor:pointer;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0f766e;">Methods / diagnostics · model scores, Japan, falsifiers</summary>
+  <div style="margin-top:12px;">
   <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
     <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 8px;">Model scores (after raw economics)</div>
     <p style="margin:0;font-size:13px;color:#334155;line-height:1.55;">
@@ -364,10 +481,10 @@
       <li>Strong nominal GDP growth</li><li>↑ tax revenue / GDP</li><li>↓ primary deficits</li><li>↑ foreign structural Treasury demand</li><li>↑ domestic savings absorption</li><li>↓ term premium</li>
     </ul>
   </div>
+  </div>
+  </details>
 </div>
-
-<div style="max-width:720px;margin:0 auto;padding:0 12px 24px;">
-  
+<div style="max-width:720px;margin:0 auto;padding:0 12px 8px;">
 <details id="ycc-glossary" style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;
   padding:12px 14px;margin:14px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
   <summary style="cursor:pointer;font-weight:700;font-size:13px;letter-spacing:.04em;
@@ -507,6 +624,13 @@
           </div>
         </details>
 </details>
-
 </div>
+<details id="digest-archive" class="drl-methods" style="max-width:720px;margin:16px auto;padding:12px 14px;
+  background:#fff;border:1px solid #e2e8f0;border-radius:12px;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+  <summary style="cursor:pointer;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0f766e;">
+    Historical archive · dated snapshots
+  </summary>
+  <div style="margin-top:10px;font-size:12px;color:#64748b;line-height:1.6;"><a href="../2026-09-02/" style="color:#0f766e;">2026-09-02</a> · <a href="../2026-08-20/" style="color:#0f766e;">2026-08-20</a> · <a href="../2026-08-19/" style="color:#0f766e;">2026-08-19</a> · <a href="../2026-08-13/" style="color:#0f766e;">2026-08-13</a></div>
+</details>
 </body></html>

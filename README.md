@@ -1,6 +1,6 @@
 # Research digests
 
-Static morning research terminal — **SpaceX · Scout · YCC · Capital Stack**.
+Static morning research terminal — **SpaceX · Scout · YCC · Capital Stack · RULES · Architecture**.
 
 **Live hub:** https://kaydeep0.github.io/ibkr-digests/
 
@@ -11,6 +11,7 @@ Static morning research terminal — **SpaceX · Scout · YCC · Capital Stack**
 | [/scout/](https://kaydeep0.github.io/ibkr-digests/scout/) | Scout · cheap / quiet names + GRAS |
 | [/ycc/](https://kaydeep0.github.io/ibkr-digests/ycc/) | YCC · sovereign financing pressure |
 | [/capital/](https://kaydeep0.github.io/ibkr-digests/capital/) | Capital Stack · price of claims |
+| [/rules/](https://kaydeep0.github.io/ibkr-digests/rules/) | RULES · architecture of capital |
 
 Dated archives: `/{slot}/YYYY-MM-DD/`.
 

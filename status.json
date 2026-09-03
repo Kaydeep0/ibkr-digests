@@ -1,15 +1,16 @@
 {
-  "generated_utc": "2026-08-21T16:34:55Z",
-  "day": "2026-08-21",
+  "generated_utc": "2026-09-03T18:47:11Z",
+  "day": "2026-09-03",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "slots": {
     "spacex": {
       "ok": true,
-      "day": "2026-08-20",
-      "source": "data/daily_reports/spacex_2026-08-20.html",
+      "day": "2026-09-02",
+      "source": "data/daily_reports/spacex_2026-09-02.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/spacex/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/spacex/2026-08-20/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/spacex/2026-09-02/",
       "archive_days": [
+        "2026-09-02",
         "2026-08-20",
         "2026-08-13"
       ],
@@ -18,7 +19,7 @@
         "metrics": [
           "Last SEC: - `2026-08-14T13:17:14` **Space Exploration Tech",
           "Next catalyst: next inventory free-up 20",
-          "14d calendar: 1",
+          "14d calendar: 0",
           "Status: linked"
         ]
       }
@@ -35,20 +36,21 @@
       "hub": {
         "today_state": "Entry gates remain closed (hub_heat_raw_below_floor); risk appetite is selective, not indiscriminate.",
         "metrics": [
-          "2 names passed",
+          "0 names passed",
           "0 new",
-          "1 dropped",
-          "Strongest signal: ENVX"
+          "0 dropped",
+          "Strongest signal: \u2014"
         ]
       }
     },
     "ycc": {
       "ok": true,
-      "day": "2026-08-20",
-      "source": "data/daily_reports/ycc_2026-08-20.html",
+      "day": "2026-09-02",
+      "source": "data/daily_reports/ycc_2026-09-02.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/ycc/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/ycc/2026-08-20/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/ycc/2026-09-02/",
       "archive_days": [
+        "2026-09-02",
         "2026-08-20",
         "2026-08-19",
         "2026-08-13"
@@ -65,30 +67,58 @@
     },
     "capital": {
       "ok": true,
-      "day": "2026-08-20",
-      "source": "data/daily_reports/capital_2026-08-20.html",
+      "day": "2026-09-02",
+      "source": "data/daily_reports/capital_2026-09-02.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/capital/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/capital/2026-08-20/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/capital/2026-09-02/",
       "archive_days": [
+        "2026-09-02",
         "2026-08-20"
       ],
       "hub": {
-        "today_state": "Pressure is concentrated in rates + credit (CREDIT TRANSMISSION); private risk premiums are on watch for migration.",
+        "today_state": "Pressure is concentrated in risk-on (RISK COMPRESSION); private risk premiums are on watch for migration.",
         "metrics": [
-          "30Y 5.19%",
-          "IG OAS 82 bp",
-          "HY OAS 275 bp",
-          "Regime: credit transmission"
+          "30Y 5.27%",
+          "IG OAS 81 bp",
+          "HY OAS 266 bp",
+          "Regime: risk compression"
+        ]
+      }
+    },
+    "rules": {
+      "ok": true,
+      "day": "2026-09-02",
+      "source": "data/daily_reports/rules_2026-09-02.html",
+      "url": "https://kaydeep0.github.io/ibkr-digests/rules/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/2026-09-02/",
+      "archive_days": [
+        "2026-09-02"
+      ],
+      "hub": {
+        "today_state": "No new capital-architecture Federal Register items versus yesterday's snapshot.",
+        "metrics": [
+          "Quiet day",
+          "Window 34 docs",
+          "FR fetch ok"
         ]
       }
     },
     "architecture": {
       "ok": true,
-      "day": "2026-08-21",
-      "source": "data/daily_reports/architecture_2026-08-21.html",
+      "day": "2026-09-03",
+      "source": "data/daily_reports/architecture_2026-09-03.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/architecture/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/architecture/2026-08-21/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/architecture/2026-09-03/",
       "archive_days": [
+        "2026-09-03",
+        "2026-09-02",
+        "2026-09-01",
+        "2026-08-31",
+        "2026-08-28",
+        "2026-08-27",
+        "2026-08-26",
+        "2026-08-25",
+        "2026-08-24",
         "2026-08-21"
       ],
       "hub": {
@@ -104,6 +134,6 @@
     }
   },
   "musk_dossier_live": "https://kaydeep0.github.io/musk-empire-dossier/",
-  "grammar": "today_state \u2192 what_changed \u2192 raw_economics \u2192 interpretation \u2192 archive",
+  "grammar": "happening \u2192 changed \u2192 chain \u2192 watch \u2192 break \u2192 evidence \u2192 methods/archive",
   "note": "HTML mirrors of daily digest emails; research only."
 }

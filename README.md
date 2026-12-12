@@ -1,5 +1,10 @@
 # Research digests
 
+> **This repository is website output only. Do not edit it.**
+> Every file here is generated in a separate private source repository and overwritten on each
+> publish. Changes made directly in this repo are deleted on the next publish. To change anything
+> on the site, change the source repository.
+
 Static morning research terminal — **SpaceX · Scout · YCC · Capital Stack · RULES · Architecture**.
 
 **Live hub:** https://kaydeep0.github.io/ibkr-digests/

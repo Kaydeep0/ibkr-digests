@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-12T06:44:02Z",
+  "generated_utc": "2026-12-12T07:03:49Z",
   "day": "2026-12-11",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "slots": {
     "spacex": {
       "ok": true,
-      "day": "2026-09-02",
-      "source": "data/daily_reports/spacex_2026-09-02.html",
+      "day": "2026-12-11",
+      "source": "data/daily_reports/spacex_2026-12-11.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/spacex/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/spacex/2026-09-02/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/spacex/2026-12-11/",
       "archive_days": [
         "2026-12-11",
         "2026-12-10",
@@ -106,10 +106,10 @@
     },
     "scout": {
       "ok": true,
-      "day": "2026-08-13",
-      "source": "data/daily_reports/scout_2026-08-13.html",
+      "day": "2026-12-11",
+      "source": "data/daily_reports/scout_2026-12-11.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/scout/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/scout/2026-08-13/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/scout/2026-12-11/",
       "archive_days": [
         "2026-12-11",
         "2026-12-10",
@@ -199,17 +199,17 @@
         ]
       },
       "data_asof": {
-        "date": "2026-08-13",
-        "label": "report 2026-08-13",
+        "date": "2026-12-11",
+        "label": "report 2026-12-11",
         "basis": "report asof"
       }
     },
     "ycc": {
       "ok": true,
-      "day": "2026-09-02",
-      "source": "data/daily_reports/ycc_2026-09-02.html",
+      "day": "2026-12-11",
+      "source": "data/daily_reports/ycc_2026-12-11.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/ycc/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/ycc/2026-09-02/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/ycc/2026-12-11/",
       "archive_days": [
         "2026-12-11",
         "2026-12-10",
@@ -308,10 +308,10 @@
     },
     "capital": {
       "ok": true,
-      "day": "2026-09-02",
-      "source": "data/daily_reports/capital_2026-09-02.html",
+      "day": "2026-12-11",
+      "source": "data/daily_reports/capital_2026-12-11.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/capital/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/capital/2026-09-02/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/capital/2026-12-11/",
       "archive_days": [
         "2026-12-11",
         "2026-12-10",
@@ -408,10 +408,10 @@
     },
     "rules": {
       "ok": true,
-      "day": "2026-09-02",
-      "source": "data/daily_reports/rules_2026-09-02.html",
+      "day": "2026-12-11",
+      "source": "data/daily_reports/rules_2026-12-11.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/rules/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/2026-09-02/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/2026-12-11/",
       "archive_days": [
         "2026-12-11",
         "2026-12-10",

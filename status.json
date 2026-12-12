@@ -1,7 +1,14 @@
 {
-  "generated_utc": "2026-12-12T07:03:49Z",
+  "generated_utc": "2026-12-12T07:08:50Z",
   "day": "2026-12-11",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
+  "run": {
+    "status": "DEGRADED",
+    "reasons": [
+      "ycc: YCC snapshot not available",
+      "capital: Capital snapshot not available"
+    ]
+  },
   "slots": {
     "spacex": {
       "ok": true,
@@ -102,7 +109,9 @@
         "date": null,
         "label": "data date not recorded",
         "basis": "none"
-      }
+      },
+      "state": "COMPLETE",
+      "degraded_reasons": []
     },
     "scout": {
       "ok": true,
@@ -202,7 +211,9 @@
         "date": "2026-12-11",
         "label": "report 2026-12-11",
         "basis": "report asof"
-      }
+      },
+      "state": "COMPLETE",
+      "degraded_reasons": []
     },
     "ycc": {
       "ok": true,
@@ -304,7 +315,11 @@
         "date": null,
         "label": "inputs date unknown",
         "basis": "input_freshness"
-      }
+      },
+      "state": "DEGRADED",
+      "degraded_reasons": [
+        "YCC snapshot not available"
+      ]
     },
     "capital": {
       "ok": true,
@@ -404,7 +419,11 @@
         "date": null,
         "label": "data date unknown",
         "basis": "no dated series"
-      }
+      },
+      "state": "DEGRADED",
+      "degraded_reasons": [
+        "Capital snapshot not available"
+      ]
     },
     "rules": {
       "ok": true,
@@ -494,7 +513,9 @@
         "date": "2026-12-10",
         "label": "FR published through 2026-12-10",
         "basis": "max publication_date"
-      }
+      },
+      "state": "COMPLETE",
+      "degraded_reasons": []
     },
     "architecture": {
       "ok": true,
@@ -593,7 +614,9 @@
           "Evidence gaps 8 withheld"
         ]
       },
-      "data_asof": null
+      "data_asof": null,
+      "state": "COMPLETE",
+      "degraded_reasons": []
     }
   },
   "musk_dossier_live": "https://kaydeep0.github.io/musk-empire-dossier/",

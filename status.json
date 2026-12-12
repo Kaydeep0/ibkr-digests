@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T06:10:17Z",
+  "generated_utc": "2026-12-12T06:13:50Z",
   "day": "2026-12-11",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "slots": {
@@ -97,6 +97,11 @@
           "14d calendar: 0",
           "Status: linked"
         ]
+      },
+      "data_asof": {
+        "date": null,
+        "label": "data date not recorded",
+        "basis": "none"
       }
     },
     "scout": {
@@ -192,6 +197,11 @@
           "1 dropped",
           "Strongest signal: RPAY"
         ]
+      },
+      "data_asof": {
+        "date": "2026-08-13",
+        "label": "report 2026-08-13",
+        "basis": "report asof"
       }
     },
     "ycc": {
@@ -289,6 +299,11 @@
           "Carry gap +173 bp",
           "3/3 clocks adverse"
         ]
+      },
+      "data_asof": {
+        "date": null,
+        "label": "inputs date unknown",
+        "basis": "input_freshness"
       }
     },
     "capital": {
@@ -384,6 +399,11 @@
           "HY OAS 365 bp",
           "Regime: credit transmission"
         ]
+      },
+      "data_asof": {
+        "date": null,
+        "label": "data date unknown",
+        "basis": "no dated series"
       }
     },
     "rules": {
@@ -469,6 +489,11 @@
           "Window 40 docs",
           "FR fetch ok"
         ]
+      },
+      "data_asof": {
+        "date": "2026-12-10",
+        "label": "FR published through 2026-12-10",
+        "basis": "max publication_date"
       }
     },
     "architecture": {
@@ -567,7 +592,8 @@
           "No architecture changes today.",
           "Evidence gaps 8 withheld"
         ]
-      }
+      },
+      "data_asof": null
     }
   },
   "musk_dossier_live": "https://kaydeep0.github.io/musk-empire-dossier/",

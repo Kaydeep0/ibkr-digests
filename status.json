@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-09-03T18:47:11Z",
-  "day": "2026-09-03",
+  "generated_utc": "2026-12-12T05:39:07Z",
+  "day": "2026-12-11",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "slots": {
     "spacex": {
@@ -15,10 +15,10 @@
         "2026-08-13"
       ],
       "hub": {
-        "today_state": "Material SEC activity in the lookback window. Next known filing window: next inventory free-up 20.",
+        "today_state": "Material SEC activity in the lookback window. Next known filing window: Next check d+7 due 20.",
         "metrics": [
-          "Last SEC: - `2026-08-14T13:17:14` **Space Exploration Tech",
-          "Next catalyst: next inventory free-up 20",
+          "Last SEC: - `2026-12-07T14:55:22` **Space Exploration Tech",
+          "Next catalyst: Next check d+7 due 20",
           "14d calendar: 0",
           "Status: linked"
         ]
@@ -36,10 +36,10 @@
       "hub": {
         "today_state": "Entry gates remain closed (hub_heat_raw_below_floor); risk appetite is selective, not indiscriminate.",
         "metrics": [
-          "0 names passed",
+          "2 names passed",
           "0 new",
-          "0 dropped",
-          "Strongest signal: \u2014"
+          "1 dropped",
+          "Strongest signal: RPAY"
         ]
       }
     },
@@ -76,12 +76,12 @@
         "2026-08-20"
       ],
       "hub": {
-        "today_state": "Pressure is concentrated in risk-on (RISK COMPRESSION); private risk premiums are on watch for migration.",
+        "today_state": "Pressure is concentrated in rates + credit (CREDIT TRANSMISSION); private risk premiums are on watch for migration.",
         "metrics": [
-          "30Y 5.27%",
-          "IG OAS 81 bp",
-          "HY OAS 266 bp",
-          "Regime: risk compression"
+          "30Y 5.31%",
+          "IG OAS 95 bp",
+          "HY OAS 365 bp",
+          "Regime: credit transmission"
         ]
       }
     },
@@ -95,21 +95,89 @@
         "2026-09-02"
       ],
       "hub": {
-        "today_state": "No new capital-architecture Federal Register items versus yesterday's snapshot.",
+        "today_state": "14 new capital-architecture Federal Register item(s) versus yesterday's snapshot.",
         "metrics": [
-          "Quiet day",
-          "Window 34 docs",
+          "14 new FR item(s)",
+          "Window 40 docs",
           "FR fetch ok"
         ]
       }
     },
     "architecture": {
       "ok": true,
-      "day": "2026-09-03",
-      "source": "data/daily_reports/architecture_2026-09-03.html",
+      "day": "2026-12-11",
+      "source": "data/daily_reports/architecture_2026-12-11.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/architecture/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/architecture/2026-09-03/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/architecture/2026-12-11/",
       "archive_days": [
+        "2026-12-11",
+        "2026-12-10",
+        "2026-12-09",
+        "2026-12-08",
+        "2026-12-07",
+        "2026-12-04",
+        "2026-12-03",
+        "2026-12-02",
+        "2026-12-01",
+        "2026-11-30",
+        "2026-11-27",
+        "2026-11-26",
+        "2026-11-24",
+        "2026-11-23",
+        "2026-11-20",
+        "2026-11-19",
+        "2026-11-18",
+        "2026-11-17",
+        "2026-11-16",
+        "2026-11-13",
+        "2026-11-12",
+        "2026-11-11",
+        "2026-11-10",
+        "2026-11-09",
+        "2026-11-06",
+        "2026-11-05",
+        "2026-11-04",
+        "2026-11-03",
+        "2026-11-02",
+        "2026-10-30",
+        "2026-10-29",
+        "2026-10-28",
+        "2026-10-27",
+        "2026-10-26",
+        "2026-10-23",
+        "2026-10-22",
+        "2026-10-21",
+        "2026-10-20",
+        "2026-10-19",
+        "2026-10-16",
+        "2026-10-15",
+        "2026-10-14",
+        "2026-10-13",
+        "2026-10-12",
+        "2026-10-09",
+        "2026-10-08",
+        "2026-10-07",
+        "2026-10-06",
+        "2026-10-05",
+        "2026-10-02",
+        "2026-10-01",
+        "2026-09-30",
+        "2026-09-29",
+        "2026-09-28",
+        "2026-09-25",
+        "2026-09-24",
+        "2026-09-23",
+        "2026-09-22",
+        "2026-09-17",
+        "2026-09-16",
+        "2026-09-15",
+        "2026-09-14",
+        "2026-09-11",
+        "2026-09-10",
+        "2026-09-09",
+        "2026-09-08",
+        "2026-09-07",
+        "2026-09-04",
         "2026-09-03",
         "2026-09-02",
         "2026-09-01",
@@ -124,8 +192,8 @@
       "hub": {
         "today_state": "Dollar rails \u2014 observation system frozen; cell changes are the signal.",
         "metrics": [
-          "Bills / marketable 22.22%",
-          "USDT Treasury bills $114.96B \u00b7 Jun 30",
+          "Bills / marketable 23.41%",
+          "USDT Treasury bills $122.84B \u00b7 Sep 30",
           "GENIUS statute ENACTED \u00b7 impl PROPOSED_RULE",
           "No architecture changes today.",
           "Evidence gaps 8 withheld"

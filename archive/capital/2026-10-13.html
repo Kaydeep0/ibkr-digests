@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html><body style="margin:0;padding:0;background:#eef2f6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
+<div style="max-width:720px;margin:0 auto;padding:18px 12px 36px;">
+  <div style="background:linear-gradient(155deg,#111827 0%,#1e3a5f 55%,#0f766e 100%);color:#f8fafc;border-radius:16px;padding:22px;margin:0 0 14px;">
+    <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#99f6e4;">Capital Stack · Price of Claims</div>
+    <h1 style="margin:8px 0 6px;font-size:22px;">Where is capital being priced?</h1>
+    <p style="margin:0;color:#cbd5e1;font-size:13px;">asof 2026-10-13 · where is the pressure moving?</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:16px 0 0;">
+      <div style="background:rgba(15,23,42,.45);border-radius:10px;padding:10px;">
+        <div style="font-size:10px;color:#94a3b8;">30Y</div>
+        <div style="font-size:22px;font-weight:700;">5.60%</div>
+      </div>
+      <div style="background:rgba(15,23,42,.45);border-radius:10px;padding:10px;">
+        <div style="font-size:10px;color:#94a3b8;">IG OAS</div>
+        <div style="font-size:22px;font-weight:700;">83bp</div>
+      </div>
+      <div style="background:rgba(15,23,42,.45);border-radius:10px;padding:10px;">
+        <div style="font-size:10px;color:#94a3b8;">HY OAS</div>
+        <div style="font-size:22px;font-weight:700;">311bp</div>
+      </div>
+    </div>
+    <p style="margin:14px 0 0;font-size:13px;">Regime <strong>CREDIT TRANSMISSION</strong> · rates + credit
+    · Migration <strong>WATCH</strong></p>
+  </div>
+
+  
+
+<style id="digest-reading-css">
+  .drl{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0f172a;}
+  .drl-today{background:#0f172a;color:#e2e8f0;border-radius:14px;padding:18px 18px 16px;margin:0 0 16px;}
+  .drl-kicker{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#99f6e4;margin:0 0 10px;}
+  .drl-block{margin:0 0 14px;}
+  .drl-block:last-child{margin-bottom:0;}
+  .drl-lab{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;margin:0 0 6px;}
+  .drl-prose{font-size:15px;line-height:1.5;color:#f8fafc;margin:0;}
+  .drl-list{margin:0;padding-left:18px;color:#e2e8f0;font-size:14px;line-height:1.5;}
+  .drl-list li{margin:0 0 4px;}
+  .drl-muted{font-size:12px;color:#94a3b8;margin:6px 0 0;}
+  .drl-chain{margin:8px 0 0;}
+  .drl-step{display:flex;gap:10px;align-items:flex-start;}
+  .drl-rail{flex:0 0 16px;display:flex;flex-direction:column;align-items:center;}
+  .drl-dot{width:12px;height:12px;border-radius:999px;margin-top:3px;}
+  .drl-stem{width:2px;flex:1;min-height:10px;background:#334155;margin:2px 0 0;}
+  .drl-step-body{flex:1;padding:0 0 10px;}
+  .drl-step-lab{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#f8fafc;}
+  .drl-step-note{font-size:13px;color:#cbd5e1;line-height:1.4;margin:2px 0 0;}
+  .drl-dot-active{background:#fde68a;}
+  .drl-dot-watch{background:#38bdf8;}
+  .drl-dot-quiet{background:#64748b;}
+  .drl-dot-stop{background:#fb7185;}
+  .drl-dot-unavailable{background:#475569;}
+  .drl-evidence{margin:18px 0 14px;}
+  .drl-evidence>h2,.drl-methods>summary{
+    font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-evidence>h2{margin:0 0 10px;}
+  .drl-methods{
+    background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:16px 0;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-methods>summary{cursor:pointer;font-weight:700;}
+  .drl-tx{
+    background:#0b1220;color:#e2e8f0;border-radius:16px;padding:22px 20px;margin:0 0 18px;
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  .drl-tx h1{margin:8px 0 8px;font-size:26px;color:#f8fafc;}
+  .drl-tx-row{display:flex;flex-direction:column;gap:0;margin:16px 0 0;}
+  .drl-tx-node{background:rgba(15,23,42,.45);border:1px solid #1e293b;border-radius:10px;padding:10px 12px;}
+  .drl-tx-arrow{text-align:center;color:#64748b;font-size:14px;padding:4px 0;}
+  .drl-tx-id{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#99f6e4;}
+  .drl-tx-role{font-size:11px;color:#94a3b8;margin:2px 0 6px;}
+  .drl-tx-note{font-size:13px;line-height:1.45;color:#e2e8f0;}
+  .drl-connect{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;margin:0 0 18px;}
+  .drl-connect h2{margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;}
+  .drl-connect p{margin:0;font-size:15px;line-height:1.5;color:#0f172a;}
+</style>
+
+<section id="digest-reading-layer" class="drl drl-today">
+  <div class="drl-kicker">Today</div>
+  <div class="drl-block">
+    <div class="drl-lab">A. What is happening?</div>
+    <p class="drl-prose">The stack is in credit transmission. The 30-year is 5.60%. Investment-grade spreads are 83 basis points. Treasury yields and corporate spreads both widened over ~1M. Migration flag from the existing model: WATCH.</p>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">B. What changed?</div>
+    <ul class="drl-list"><li>No material day-over-day moves above thresholds.</li></ul>
+    <div class="drl-muted">versus prior observation · 2026-10-12</div>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">C. Where does this sit in the chain?</div>
+    <div class="drl-muted">Risk-free rate → investment grade → high yield → preferred → equity → real economy</div>
+    <div class="drl-chain"><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Risk-free rate</div>
+    <div class="drl-step-note">30-year 5.60%</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-quiet"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Investment grade</div>
+    <div class="drl-step-note">IG OAS 83 bp</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-active"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">High yield</div>
+    <div class="drl-step-note">HY OAS 311 bp</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-unavailable"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Preferred</div>
+    <div class="drl-step-note">Preferred yield is not on a licensed series</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-unavailable"></div><div class="drl-stem"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Equity</div>
+    <div class="drl-step-note">Forward earnings yield is not on a licensed series</div>
+  </div>
+</div><div class="drl-step">
+  <div class="drl-rail"><div class="drl-dot drl-dot-quiet"></div></div>
+  <div class="drl-step-body">
+    <div class="drl-step-lab">Real economy</div>
+    <div class="drl-step-note">Servicing base — not a same-day market print on this page</div>
+  </div>
+</div></div>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">D. What am I watching next?</div>
+    <ul class="drl-list"><li>The next layer that would have to move to confirm transmission down the stack.</li><li>A same-month move in preferred yield or equity earnings yield, once those series are available.</li></ul>
+  </div>
+  <div class="drl-block">
+    <div class="drl-lab">E. What would break this read?</div>
+    <ul class="drl-list"><li>The pressure locus flipping while the quoted layers do not move with it.</li></ul>
+  </div>
+</section>
+
+
+  <section id="digest-evidence" class="drl-evidence">
+  <h2 style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#0f766e;margin:0 0 10px;">Evidence / Model</h2>
+  <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
+    <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 10px;">Capital stack</div>
+    <table style="width:100%;border-collapse:collapse;">
+      <thead><tr style="text-align:left;font-size:11px;color:#64748b;">
+        <th style="padding:6px 8px;">Layer</th><th style="padding:6px 8px;">Benchmark</th>
+        <th style="padding:6px 8px;text-align:right;">Level</th><th style="padding:6px 8px;text-align:right;">1M</th>
+        <th style="padding:6px 8px;">Quality</th>
+      </tr></thead>
+      <tbody><tr>
+          <td style="padding:6px 8px;font-size:12px;">RISK-FREE</td>
+          <td style="padding:6px 8px;font-size:12px;">3M Treasury</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">4.23%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+29bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">RISK-FREE</td>
+          <td style="padding:6px 8px;font-size:12px;">2Y Treasury</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">4.75%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+36bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">RISK-FREE</td>
+          <td style="padding:6px 8px;font-size:12px;">5Y Treasury</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">4.99%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+42bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">RISK-FREE</td>
+          <td style="padding:6px 8px;font-size:12px;">10Y Treasury</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">5.22%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+42bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">RISK-FREE</td>
+          <td style="padding:6px 8px;font-size:12px;">20Y Treasury</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">5.64%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+38bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">RISK-FREE</td>
+          <td style="padding:6px 8px;font-size:12px;">30Y Treasury</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">5.60%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+35bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">ICE BofA US Corp EY</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">5.96%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+25bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">ICE BofA US Corp OAS</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">83bp</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+3bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">BBB effective yield</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">6.16%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+27bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">BBB OAS</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">102bp</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+5bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">US HY effective yield</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">8.09%</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+68bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">US HY OAS</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">311bp</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+46bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">BB OAS</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">188bp</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+38bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">B OAS</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">310bp</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+37bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">CORPORATE</td>
+          <td style="padding:6px 8px;font-size:12px;">CCC OAS</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">1253bp</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">+177bp</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">actual</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">PREFERRED</td>
+          <td style="padding:6px 8px;font-size:12px;">Preferred yield</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">unavailable</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">EQUITY</td>
+          <td style="padding:6px 8px;font-size:12px;">S&amp;P 500 fwd earn yield</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">unavailable</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">EQUITY</td>
+          <td style="padding:6px 8px;font-size:12px;">S&amp;P 500 trail earn yield</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">unavailable</td>
+        </tr><tr>
+          <td style="padding:6px 8px;font-size:12px;">EQUITY</td>
+          <td style="padding:6px 8px;font-size:12px;">S&amp;P 500 div yield</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:12px;text-align:right;">N/A</td>
+          <td style="padding:6px 8px;font-size:11px;color:#64748b;">unavailable</td>
+        </tr></tbody>
+    </table>
+  </div>
+
+  <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
+    <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 10px;">Claim ladder</div>
+    
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">COMMON EQUITY</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">N/A</div>
+          <div style="font-size:11px;color:#94a3b8;">S&amp;P fwd earnings yield · residual claim</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">PREFERRED EQUITY</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">N/A</div>
+          <div style="font-size:11px;color:#94a3b8;">vs 30Y None bp</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">HIGH YIELD</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">8.09%</div>
+          <div style="font-size:11px;color:#94a3b8;">OAS 311.0 bp</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">INVESTMENT GRADE</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">5.96%</div>
+          <div style="font-size:11px;color:#94a3b8;">OAS 83.0 bp</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">30Y TREASURY</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">5.60%</div>
+          <div style="font-size:11px;color:#94a3b8;">sovereign clearing</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">3M / CASH</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">4.23%</div>
+          <div style="font-size:11px;color:#94a3b8;">risk-free front</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+        <div style="text-align:center;margin:0 0 4px;">
+          <div style="font-size:11px;letter-spacing:.06em;color:#64748b;">NOMINAL GDP / REAL ECONOMY</div>
+          <div style="font-size:20px;font-weight:700;color:#0f172a;">N/A</div>
+          <div style="font-size:11px;color:#94a3b8;">FLOOR · servicing base (from YCC context)</div>
+          <div style="color:#cbd5e1;font-size:14px;">↑</div>
+        </div>
+  </div>
+
+  <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
+    <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 8px;">Key spreads</div>
+    <p style="margin:0;font-size:13px;color:#334155;">
+      IG OAS 83bp · HY OAS 311bp ·
+      HY−IG +213bp · CCC−BB +1065bp
+    </p>
+  </div>
+
+  <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
+    <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 8px;">Daily read</div>
+    <p style="margin:0;font-size:14px;line-height:1.55;color:#0f172a;">Long-end Treasury (30Y) changed +35bp over ~1M (now 5.6%). IG OAS changed +3bp over ~1M (now 83.0bp). Regime: CREDIT TRANSMISSION — Treasury yields and corporate spreads both widened over ~1M. Equity earnings yield is N/A (no licensed forward PE); cannot confirm equity confirmation/resistance from valuation. Preferred yield is N/A until a licensed preferred yield series is wired. Official actions: stance QT; Fed Treasury flow -0.4 $tn/y; buybacks 0.12 $tn/y. Risk-premium migration flag: WATCH. Official stance (from YCC context): QT. No claim that YCC has begun unless an explicit yield target exists.</p>
+  </div>
+  </section>
+  <details id="digest-methods" class="drl-methods" style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:0 0 14px;">
+  <summary style="cursor:pointer;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#0f766e;">Methods / diagnostics · YCC context and quality notes</summary>
+  <div style="margin-top:12px;">
+  <div style="background:#fff;border-radius:14px;padding:16px;margin:0 0 14px;">
+    <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#64748b;margin:0 0 8px;">Fed / Treasury → market</div>
+    <p style="margin:0;font-size:13px;color:#334155;">
+      Stance QT · SFPI 73.1 · YMRI 45.8 ·
+      FCG 173.0bp (YCC context)
+    </p>
+  </div>
+  <p style="font-size:11px;color:#64748b;line-height:1.45;margin:0;">
+    ICE BofA via FRED (internal research). No master score. N/A preferred over fabricated precision.
+    Preferred yield &amp; S&amp;P forward earnings yield require licensed series before use.
+  </p>
+  </div>
+  </details>
+</div>
+</body></html>

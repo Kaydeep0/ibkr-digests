@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-15",
-  "retrieved_at": "2026-12-15T10:56:55Z",
+  "retrieved_at": "2026-12-16T06:45:18Z",
   "hub_wired": true,
   "batch": 1,
   "admitted": [
@@ -19,9 +19,12 @@
     "genius_statute_legal_state",
     "genius_foreign_registration",
     "repo_clearing",
+    "strategic_bitcoin_reserve_legal_state",
+    "btc_reserve_administration_mandate",
+    "btc_budget_neutral_acquisition_strategy_mandate",
     "gold_reserve_custody"
   ],
-  "withheld_count": 14,
+  "withheld_count": 11,
   "path": "architecture/",
   "source": "data/architecture/batch1/batch1_results.json",
   "hub": {
@@ -29,7 +32,7 @@
     "metrics": [
       "Bills / marketable 23.41%",
       "USDT Treasury bills $122.84B \u00b7 Sep 30",
-      "GENIUS statute ENACTED \u00b7 impl PROPOSED_RULE",
+      "GENIUS statute ENACTED \u00b7 impl MIXED (2/9 final)",
       "No architecture changes today.",
       "Evidence gaps 8 withheld"
     ]

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T06:45:28Z",
+  "generated_utc": "2026-12-16T21:45:54Z",
   "day": "2026-12-16",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
@@ -207,10 +207,10 @@
       "hub": {
         "today_state": "Entry gates remain closed (hub_heat_raw_below_floor); risk appetite is selective, not indiscriminate.",
         "metrics": [
-          "3 names passed",
+          "1 names passed",
           "0 new",
-          "0 dropped",
-          "Strongest signal: RPAY"
+          "2 dropped",
+          "Strongest signal: STEM"
         ]
       },
       "data_asof": {
@@ -423,14 +423,14 @@
         "today_state": "Regime classification withheld: it depends on YCC inputs that are not current (migration flag on market data alone: WATCH).",
         "metrics": [
           "30Y 5.24%",
-          "IG OAS 101 bp",
-          "HY OAS 385 bp",
+          "IG OAS 103 bp",
+          "HY OAS 391 bp",
           "Regime: withheld \u2014 stale ycc dependency"
         ]
       },
       "data_asof": {
-        "date": "2026-12-14",
-        "label": "data 2026-12-14 (23/28 series; range 2026-12-11 \u2192 2026-12-16)",
+        "date": "2026-12-15",
+        "label": "data 2026-12-15 (20/28 series; range 2026-12-11 \u2192 2026-12-16)",
         "basis": "modal obs_date of actual series",
         "min": "2026-12-11",
         "max": "2026-12-16"
@@ -520,16 +520,16 @@
         "2026-09-02"
       ],
       "hub": {
-        "today_state": "No new capital-architecture Federal Register items versus the previous snapshot (2026-12-15).",
+        "today_state": "6 new capital-architecture Federal Register item(s) versus the previous snapshot (2026-12-15).",
         "metrics": [
-          "Quiet day",
-          "Window 33 docs",
+          "6 new FR item(s)",
+          "Window 36 docs",
           "FR fetch ok"
         ]
       },
       "data_asof": {
-        "date": "2026-12-15",
-        "label": "FR published through 2026-12-15",
+        "date": "2026-12-16",
+        "label": "FR published through 2026-12-16",
         "basis": "max publication_date"
       },
       "state": "COMPLETE",

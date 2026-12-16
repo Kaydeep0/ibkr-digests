@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-15",
-  "retrieved_at": "2026-12-16T06:45:18Z",
+  "asof": "2026-12-16",
+  "retrieved_at": "2026-12-16T21:52:59Z",
   "hub_wired": true,
   "batch": 1,
   "admitted": [
@@ -17,14 +17,11 @@
     "usdc_circulating_supply",
     "cash_compliance_milestone",
     "genius_statute_legal_state",
-    "genius_foreign_registration",
     "repo_clearing",
     "strategic_bitcoin_reserve_legal_state",
-    "btc_reserve_administration_mandate",
-    "btc_budget_neutral_acquisition_strategy_mandate",
     "gold_reserve_custody"
   ],
-  "withheld_count": 11,
+  "withheld_count": 14,
   "path": "architecture/",
   "source": "data/architecture/batch1/batch1_results.json",
   "hub": {

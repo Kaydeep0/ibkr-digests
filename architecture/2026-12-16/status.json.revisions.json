@@ -8,6 +8,12 @@
       "source_key": "6858b139dc6bdb1d0e11ee849115868d73c4ee9ee99fc7c9d4fb99fcd2f47b37",
       "adopted": true,
       "recorded_at": "2026-12-17T04:14:08Z"
+    },
+    {
+      "n": 2,
+      "file": "status.r2.json",
+      "source_key": "565e9be772e19fb7529a9ed80e345bc116a692a449d4f9b93f9a5e831b772b92",
+      "published_at": "2026-12-17T07:42:34Z"
     }
   ]
 }

@@ -8,6 +8,12 @@
       "source_key": "b616891f75c26e102a853e05fa8a914209cfa730acba519eb7cf14f58ff971fd",
       "adopted": true,
       "recorded_at": "2026-12-17T04:14:08Z"
+    },
+    {
+      "n": 2,
+      "file": "index.r2.html",
+      "source_key": "2116df0e4579bcde1a27a8275fa517dd607d51dc5cf636e0a63aac2bc5182157",
+      "published_at": "2026-12-17T07:42:34Z"
     }
   ]
 }

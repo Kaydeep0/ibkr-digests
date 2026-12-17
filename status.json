@@ -1,22 +1,23 @@
 {
-  "generated_utc": "2026-12-17T03:37:45Z",
-  "day": "2026-12-16",
+  "generated_utc": "2026-12-17T04:02:46Z",
+  "day": "2026-12-17",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
     "status": "DEGRADED",
     "reasons": [
-      "ycc: YCC inputs not current (inputs as of 2026-08-20)",
-      "capital: YCC-dependent conclusions withheld: YCC inputs are dated 2026-08-20 (118 days old), older than the 7-day limit"
+      "ycc: YCC inputs not current (35 of 76 past their limit)",
+      "capital: YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: debt_maturing_1y_tn, foreign_official_purchases_tn_yoy, foreign_official_ust_tn, gross_coupon_issuance_tn_yoy, historical_macro_term_premium_bp, other_structural_demand_tn_yoy\u2026"
     ]
   },
   "slots": {
     "spacex": {
       "ok": true,
-      "day": "2026-12-16",
-      "source": "data/daily_reports/spacex_2026-12-16.html",
+      "day": "2026-12-17",
+      "source": "data/daily_reports/spacex_2026-12-17.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/spacex/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/spacex/2026-12-16/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/spacex/2026-12-17/",
       "archive_days": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-12",
@@ -118,11 +119,12 @@
     },
     "scout": {
       "ok": true,
-      "day": "2026-12-16",
-      "source": "data/daily_reports/scout_2026-12-16.html",
+      "day": "2026-12-17",
+      "source": "data/daily_reports/scout_2026-12-17.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/scout/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/scout/2026-12-16/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/scout/2026-12-17/",
       "archive_days": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-12",
@@ -207,15 +209,15 @@
       "hub": {
         "today_state": "Entry gates remain closed (hub_heat_raw_below_floor); risk appetite is selective, not indiscriminate.",
         "metrics": [
-          "1 names passed",
+          "0 names passed",
           "0 new",
-          "2 dropped",
-          "Strongest signal: STEM"
+          "1 dropped",
+          "Strongest signal: \u2014"
         ]
       },
       "data_asof": {
-        "date": "2026-12-16",
-        "label": "report 2026-12-16",
+        "date": "2026-12-17",
+        "label": "report 2026-12-17",
         "basis": "report asof"
       },
       "state": "COMPLETE",
@@ -223,11 +225,12 @@
     },
     "ycc": {
       "ok": true,
-      "day": "2026-12-16",
-      "source": "data/daily_reports/ycc_2026-12-16.html",
+      "day": "2026-12-17",
+      "source": "data/daily_reports/ycc_2026-12-17.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/ycc/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/ycc/2026-12-16/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/ycc/2026-12-17/",
       "archive_days": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-12",
@@ -312,32 +315,33 @@
         "2026-08-13"
       ],
       "hub": {
-        "today_state": "STALE INPUTS (as of 2026-08-20, 118 days old) \u2014 last reading: All three financing clocks are deteriorating, while policy response remains partial.",
+        "today_state": "STALE INPUTS (as of 2026-08-20, 119 days old) \u2014 last reading: All three financing clocks are deteriorating, while policy response remains partial.",
         "metrics": [
-          "Financing pressure 73",
-          "Policy response 46",
-          "Carry gap +173 bp",
+          "Financing pressure 65",
+          "Policy response 55",
+          "Carry gap +198 bp",
           "3/3 clocks adverse",
           "Inputs as of 2026-08-20 \u26a0 stale"
         ]
       },
       "data_asof": {
-        "date": "2026-08-20",
-        "label": "inputs 2026-08-20 (118d old)",
+        "date": "2026-07-01",
+        "label": "inputs 2026-07-01 (119d old)",
         "basis": "input_freshness.asof"
       },
       "state": "DEGRADED",
       "degraded_reasons": [
-        "YCC inputs not current (inputs as of 2026-08-20)"
+        "YCC inputs not current (35 of 76 past their limit)"
       ]
     },
     "capital": {
       "ok": true,
-      "day": "2026-12-16",
-      "source": "data/daily_reports/capital_2026-12-16.html",
+      "day": "2026-12-17",
+      "source": "data/daily_reports/capital_2026-12-17.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/capital/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/capital/2026-12-16/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/capital/2026-12-17/",
       "archive_days": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-12",
@@ -420,33 +424,34 @@
         "2026-08-20"
       ],
       "hub": {
-        "today_state": "Pressure is concentrated in risk premium migrating off Treasury (POLICY SUPPRESSION / RISK MIGRATION); private risk premiums are on watch for migration.",
+        "today_state": "Regime classification withheld: it depends on YCC inputs that are not current (migration flag on market data alone: WATCH).",
         "metrics": [
-          "30Y 5.30%",
-          "IG OAS 97 bp",
-          "HY OAS 376 bp",
-          "Regime: policy suppression / risk migration"
+          "30Y 5.24%",
+          "IG OAS 103 bp",
+          "HY OAS 391 bp",
+          "Regime: withheld \u2014 stale ycc dependency"
         ]
       },
       "data_asof": {
         "date": "2026-12-15",
-        "label": "data 2026-12-15 (20/28 series; range 2026-12-11 \u2192 2026-12-16)",
+        "label": "data 2026-12-15 (19/28 series; range 2026-12-11 \u2192 2026-12-17)",
         "basis": "modal obs_date of actual series",
         "min": "2026-12-11",
-        "max": "2026-12-16"
+        "max": "2026-12-17"
       },
       "state": "DEGRADED",
       "degraded_reasons": [
-        "YCC-dependent conclusions withheld: YCC inputs are dated 2026-08-20 (118 days old), older than the 7-day limit"
+        "YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: debt_maturing_1y_tn, foreign_official_purchases_tn_yoy, foreign_official_ust_tn, gross_coupon_issuance_tn_yoy, historical_macro_term_premium_bp, other_structural_demand_tn_yoy\u2026"
       ]
     },
     "rules": {
       "ok": true,
-      "day": "2026-12-16",
-      "source": "data/daily_reports/rules_2026-12-16.html",
+      "day": "2026-12-17",
+      "source": "data/daily_reports/rules_2026-12-17.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/rules/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/2026-12-16/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/2026-12-17/",
       "archive_days": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-12",
@@ -520,10 +525,10 @@
         "2026-09-02"
       ],
       "hub": {
-        "today_state": "6 new capital-architecture Federal Register item(s) versus the previous snapshot (2026-12-15).",
+        "today_state": "No new capital-architecture Federal Register items versus the previous snapshot (2026-12-16).",
         "metrics": [
-          "6 new FR item(s)",
-          "Window 36 docs",
+          "Quiet day",
+          "Window 34 docs",
           "FR fetch ok"
         ]
       },

@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-17T04:14:17Z",
+  "generated_utc": "2026-12-17T07:37:17Z",
   "day": "2026-12-17",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
     "status": "DEGRADED",
     "reasons": [
-      "ycc: YCC inputs not current (35 of 76 past their limit)",
-      "capital: YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: debt_maturing_1y_tn, foreign_official_purchases_tn_yoy, foreign_official_ust_tn, gross_coupon_issuance_tn_yoy, historical_macro_term_premium_bp, other_structural_demand_tn_yoy\u2026"
+      "ycc: YCC inputs not current (16 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)",
+      "capital: YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: historical_macro_term_premium_bp"
     ]
   },
   "slots": {
@@ -211,7 +211,7 @@
         "metrics": [
           "0 names passed",
           "0 new",
-          "1 dropped",
+          "0 dropped",
           "Strongest signal: \u2014"
         ]
       },
@@ -317,8 +317,8 @@
       "hub": {
         "today_state": "STALE INPUTS (as of 2026-08-20, 119 days old) \u2014 last reading: All three financing clocks are deteriorating, while policy response remains partial.",
         "metrics": [
-          "Financing pressure 65",
-          "Policy response 55",
+          "Financing pressure 67",
+          "Policy response 54",
           "Carry gap +198 bp",
           "3/3 clocks adverse",
           "Inputs as of 2026-08-20 \u26a0 stale"
@@ -331,7 +331,7 @@
       },
       "state": "DEGRADED",
       "degraded_reasons": [
-        "YCC inputs not current (35 of 76 past their limit)"
+        "YCC inputs not current (16 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)"
       ]
     },
     "capital": {
@@ -441,7 +441,7 @@
       },
       "state": "DEGRADED",
       "degraded_reasons": [
-        "YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: debt_maturing_1y_tn, foreign_official_purchases_tn_yoy, foreign_official_ust_tn, gross_coupon_issuance_tn_yoy, historical_macro_term_premium_bp, other_structural_demand_tn_yoy\u2026"
+        "YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: historical_macro_term_premium_bp"
       ]
     },
     "rules": {

@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-17T07:42:43Z",
+  "generated_utc": "2026-12-17T18:29:03Z",
   "day": "2026-12-17",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
     "status": "DEGRADED",
     "reasons": [
-      "ycc: YCC inputs not current (16 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)",
+      "ycc: YCC inputs not current (15 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)",
       "capital: YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: historical_macro_term_premium_bp"
     ]
   },
@@ -331,7 +331,7 @@
       },
       "state": "DEGRADED",
       "degraded_reasons": [
-        "YCC inputs not current (16 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)"
+        "YCC inputs not current (15 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)"
       ]
     },
     "capital": {
@@ -428,13 +428,13 @@
         "metrics": [
           "30Y 5.24%",
           "IG OAS 103 bp",
-          "HY OAS 391 bp",
+          "HY OAS 389 bp",
           "Regime: withheld \u2014 stale ycc dependency"
         ]
       },
       "data_asof": {
-        "date": "2026-12-15",
-        "label": "data 2026-12-15 (19/28 series; range 2026-12-11 \u2192 2026-12-17)",
+        "date": "2026-12-16",
+        "label": "data 2026-12-16 (13/28 series; range 2026-12-11 \u2192 2026-12-17)",
         "basis": "modal obs_date of actual series",
         "min": "2026-12-11",
         "max": "2026-12-17"
@@ -525,16 +525,16 @@
         "2026-09-02"
       ],
       "hub": {
-        "today_state": "No new capital-architecture Federal Register items versus the previous snapshot (2026-12-16).",
+        "today_state": "10 new capital-architecture Federal Register item(s) versus the previous snapshot (2026-12-16).",
         "metrics": [
-          "Quiet day",
-          "Window 34 docs",
+          "10 new FR item(s)",
+          "Window 42 docs",
           "FR fetch ok"
         ]
       },
       "data_asof": {
-        "date": "2026-12-16",
-        "label": "FR published through 2026-12-16",
+        "date": "2026-12-17",
+        "label": "FR published through 2026-12-17",
         "basis": "max publication_date"
       },
       "state": "COMPLETE",

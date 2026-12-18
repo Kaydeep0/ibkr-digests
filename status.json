@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T02:52:23Z",
-  "day": "unknown",
+  "generated_utc": "2026-12-18T02:58:07Z",
+  "day": "2026-12-18",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
     "status": "DEGRADED",
@@ -556,10 +556,10 @@
     },
     "rules": {
       "ok": true,
-      "day": "unknown",
-      "source": "data/daily_reports/rules_timeline_latest.html",
+      "day": "2026-12-18",
+      "source": "data/daily_reports/rules_2026-12-18.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/rules/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/unknown/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/rules/2026-12-18/",
       "archive_days": [
         "2026-12-18",
         "2026-12-17",

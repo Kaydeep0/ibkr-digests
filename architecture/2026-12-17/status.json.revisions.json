@@ -13,6 +13,12 @@
       "file": "status.r2.json",
       "source_key": "644c25f809fbd32a46b84ea6cc18846678ac134b5ac4e3861bc2269f19fbf381",
       "published_at": "2026-12-18T02:52:13Z"
+    },
+    {
+      "n": 3,
+      "file": "status.r3.json",
+      "source_key": "e8dcecf360111a42c9156d054b7268ece6a062000196791b35d83c96489fff2a",
+      "published_at": "2026-12-18T02:59:42Z"
     }
   ]
 }

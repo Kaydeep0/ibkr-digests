@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T18:10:15Z",
+  "generated_utc": "2026-12-18T18:17:17Z",
   "day": "2026-12-18",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
@@ -669,11 +669,12 @@
     },
     "architecture": {
       "ok": true,
-      "day": "2026-12-17",
-      "source": "data/daily_reports/architecture_2026-12-17.html",
+      "day": "2026-12-18",
+      "source": "data/daily_reports/architecture_2026-12-18.html",
       "url": "https://kaydeep0.github.io/ibkr-digests/architecture/",
-      "archive_url": "https://kaydeep0.github.io/ibkr-digests/architecture/2026-12-17/",
+      "archive_url": "https://kaydeep0.github.io/ibkr-digests/architecture/2026-12-18/",
       "archive_days": [
+        "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",

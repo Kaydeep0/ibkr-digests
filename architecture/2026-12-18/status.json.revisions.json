@@ -1,0 +1,12 @@
+{
+  "file": "status.json",
+  "rule": "write-once per source (P3.10-F)",
+  "revisions": [
+    {
+      "n": 1,
+      "file": "status.json",
+      "source_key": "124fc104b8ef751d70e83e5da4240d08660c57603c6394b16e94ad864b7593d4",
+      "published_at": "2026-12-18T18:17:06Z"
+    }
+  ]
+}

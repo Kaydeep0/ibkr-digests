@@ -7,6 +7,12 @@
       "file": "status.json",
       "source_key": "db62c5c229f589a305f3312f44f103bdfc3ca5bf5e8b37a7258cdd8753b6edf8",
       "published_at": "2026-12-17T18:34:35Z"
+    },
+    {
+      "n": 2,
+      "file": "status.r2.json",
+      "source_key": "644c25f809fbd32a46b84ea6cc18846678ac134b5ac4e3861bc2269f19fbf381",
+      "published_at": "2026-12-18T02:52:13Z"
     }
   ]
 }

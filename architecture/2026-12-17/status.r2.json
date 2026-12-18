@@ -1,0 +1,44 @@
+{
+  "asof": "2026-12-17",
+  "retrieved_at": "2026-12-18T02:52:13Z",
+  "hub_wired": true,
+  "batch": 1,
+  "admitted": [
+    "ust_bills_outstanding",
+    "ust_marketable_debt",
+    "ust_bill_share",
+    "ibkr_usdc_funding_rail",
+    "ibkr_usdc_auto_convert_to_usd",
+    "genius_implementation_rule_state",
+    "usdt_reserve_treasury_bills",
+    "usdt_reserve_report_asof",
+    "fed_ust_holdings",
+    "fo_custody_h41",
+    "usdc_circulating_supply",
+    "cash_compliance_milestone",
+    "genius_statute_legal_state",
+    "repo_clearing",
+    "strategic_bitcoin_reserve_legal_state",
+    "btc_budget_neutral_acquisition_strategy_mandate",
+    "us_official_gold_ounces",
+    "us_official_gold_book_value",
+    "gold_reserve_custody",
+    "gold_reserve_legal_treatment"
+  ],
+  "withheld_count": 10,
+  "path": "architecture/",
+  "source": "data/architecture/batch1/batch1_results.json",
+  "hub": {
+    "today_state": "Dollar rails \u2014 observation system frozen; cell changes are the signal.",
+    "metrics": [
+      "Bills / marketable 23.41%",
+      "USDT Treasury bills $122.84B \u00b7 Sep 30",
+      "GENIUS statute ENACTED \u00b7 impl MIXED (2/9 final)",
+      "No architecture changes today.",
+      "Evidence gaps 10 withheld (8 by design)"
+    ]
+  },
+  "no_scores": true,
+  "ontology_frozen": true,
+  "cell_change_log": "/home/runner/work/ibkr/ibkr/data/architecture/cell_change_log"
+}

@@ -1,0 +1,12 @@
+{
+  "file": "2026-12-18.html",
+  "rule": "write-once per source (P3.10-F)",
+  "revisions": [
+    {
+      "n": 1,
+      "file": "2026-12-18.html",
+      "source_key": "76891875461df87b8ecf04ece138c7b0e3619dc5d5c81641bcc1aba1d4cff34d",
+      "published_at": "2026-12-18T02:49:45Z"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T02:34:16Z",
+  "generated_utc": "2026-12-18T02:39:50Z",
   "day": "2026-12-17",
   "site": "https://kaydeep0.github.io/ibkr-digests/",
   "run": {
@@ -8,6 +8,63 @@
       "ycc: YCC inputs not current (15 of 75 past their limit or unsupported; 7 of 19 headline conclusions withheld)",
       "capital: YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: historical_macro_term_premium_bp"
     ]
+  },
+  "source_health": {
+    "day": "2026-12-18",
+    "states": [
+      "FRESH",
+      "DELAYED",
+      "STALE",
+      "FAILED",
+      "UNAVAILABLE",
+      "FIXED"
+    ],
+    "by_slot": {
+      "ycc": {
+        "FRESH": 63,
+        "DELAYED": 0,
+        "STALE": 0,
+        "FAILED": 0,
+        "UNAVAILABLE": 10,
+        "FIXED": 2
+      },
+      "architecture": {
+        "FRESH": 8,
+        "DELAYED": 0,
+        "STALE": 0,
+        "FAILED": 0,
+        "UNAVAILABLE": 2,
+        "FIXED": 0
+      }
+    },
+    "conclusions": {
+      "ycc": {
+        "total": 19,
+        "nd": [],
+        "withheld": [
+          "clocks_against",
+          "lag_sfpi_minus_ymri",
+          "mpar_pct",
+          "projected_ir_2029_pct",
+          "sfpi",
+          "ycc_necessity_gap",
+          "ycc_necessity_score"
+        ],
+        "current": 12
+      },
+      "capital": {
+        "total": 26,
+        "nd": [],
+        "withheld": [
+          "dxy_chg_3m_pct",
+          "gold_ret_3m_pct",
+          "historical_macro_term_premium_bp",
+          "mpar_pct",
+          "sfpi"
+        ],
+        "current": 21
+      }
+    }
   },
   "slots": {
     "spacex": {
@@ -114,6 +171,10 @@
         "label": "data date not recorded",
         "basis": "none"
       },
+      "source_health": {
+        "sources": null,
+        "conclusions": null
+      },
       "state": "COMPLETE",
       "degraded_reasons": []
     },
@@ -219,6 +280,10 @@
         "date": "2026-12-17",
         "label": "report 2026-12-17",
         "basis": "report asof"
+      },
+      "source_health": {
+        "sources": null,
+        "conclusions": null
       },
       "state": "COMPLETE",
       "degraded_reasons": []
@@ -328,6 +393,30 @@
         "date": "2026-07-01",
         "label": "inputs 2026-07-01 (119d old)",
         "basis": "input_freshness.asof"
+      },
+      "source_health": {
+        "sources": {
+          "FRESH": 63,
+          "DELAYED": 0,
+          "STALE": 0,
+          "FAILED": 0,
+          "UNAVAILABLE": 10,
+          "FIXED": 2
+        },
+        "conclusions": {
+          "total": 19,
+          "nd": [],
+          "withheld": [
+            "clocks_against",
+            "lag_sfpi_minus_ymri",
+            "mpar_pct",
+            "projected_ir_2029_pct",
+            "sfpi",
+            "ycc_necessity_gap",
+            "ycc_necessity_score"
+          ],
+          "current": 12
+        }
       },
       "state": "DEGRADED",
       "degraded_reasons": [
@@ -439,6 +528,21 @@
         "min": "2026-12-11",
         "max": "2026-12-17"
       },
+      "source_health": {
+        "sources": null,
+        "conclusions": {
+          "total": 26,
+          "nd": [],
+          "withheld": [
+            "dxy_chg_3m_pct",
+            "gold_ret_3m_pct",
+            "historical_macro_term_premium_bp",
+            "mpar_pct",
+            "sfpi"
+          ],
+          "current": 21
+        }
+      },
       "state": "DEGRADED",
       "degraded_reasons": [
         "YCC-dependent conclusions withheld: it uses YCC inputs past their freshness limit: historical_macro_term_premium_bp"
@@ -536,6 +640,10 @@
         "date": "2026-12-17",
         "label": "FR published through 2026-12-17",
         "basis": "max publication_date"
+      },
+      "source_health": {
+        "sources": null,
+        "conclusions": null
       },
       "state": "COMPLETE",
       "degraded_reasons": []
@@ -642,6 +750,17 @@
         ]
       },
       "data_asof": null,
+      "source_health": {
+        "sources": {
+          "FRESH": 8,
+          "DELAYED": 0,
+          "STALE": 0,
+          "FAILED": 0,
+          "UNAVAILABLE": 2,
+          "FIXED": 0
+        },
+        "conclusions": null
+      },
       "state": "COMPLETE",
       "degraded_reasons": []
     }
